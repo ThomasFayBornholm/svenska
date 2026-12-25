@@ -1,4 +1,14 @@
 {
+    "annan": [
+        "annat",
+        "andra",
+        "andre",
+        "andra"
+    ],
+    "du": [
+        "dig",
+        "dej"
+    ],
     "dylik": [
         "dylik",
         "dylikt",
@@ -12,18 +22,18 @@
         "",
         "ena-2"
     ],
+    "er": [
+        "ert",
+        "era"
+    ],
     "ingen": [
         "ingen",
         "inget",
         "inga"
     ],
-    "ni": [
-        "er",
-        "eder"
-    ],
-    "er": [
-        "ert",
-        "era"
+    "jag": [
+        "mig",
+        "mej"
     ],
     "mången": [
         "månget",
@@ -36,29 +46,25 @@
         "flest",
         "mången"
     ],
+    "ni": [
+        "er",
+        "eder"
+    ],
     "någon": [
         "något",
         "nåt",
         "några"
     ],
-    "sån": [
-        "sånt",
-        "såna"
-    ],
     "sådan": [
         "sådant",
         "sådana"
     ],
+    "sån": [
+        "sånt",
+        "såna"
+    ],
     "vad": [
         "vad"
-    ],
-    "jag": [
-        "mig",
-        "mej"
-    ],
-    "du": [
-        "dig",
-        "dej"
     ],
     "vi": [
         "oss"

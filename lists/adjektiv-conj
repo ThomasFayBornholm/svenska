@@ -1,4 +1,10 @@
 {
+    "": [
+        "sjangdobelt",
+        "sjangdobla",
+        "schangdobelt",
+        "schangdobla"
+    ],
     "abderitisk": [
         "abderitisk",
         "abderitiskt",
@@ -896,6 +902,10 @@
         "apodiktisk",
         "apodiktiskt",
         "apodiktiska"
+    ],
+    "apokryfisk": [
+        "apokryfiskt",
+        "apokryfiska"
     ],
     "apollinisk": [
         "apollinisk",
@@ -2519,6 +2529,10 @@
         "bleka",
         "blek"
     ],
+    "blekfet": [
+        "blekfett",
+        "blekfeta"
+    ],
     "bleklagd": [
         "bleklagt",
         "bleklagda",
@@ -3865,7 +3879,6 @@
         "dyra"
     ],
     "dyrbar": [
-        "dyrbar",
         "dyrbart",
         "dyrbara"
     ],
@@ -3961,6 +3974,10 @@
         "echaufferad",
         "echaufferat",
         "echaufferade"
+    ],
+    "edlig": [
+        "edligt",
+        "edliga"
     ],
     "efemär": [
         "efemär",
@@ -5391,6 +5408,10 @@
         "flottigt",
         "flottiga"
     ],
+    "fluffig": [
+        "fluffigt",
+        "fluffiga"
+    ],
     "flummig": [
         "flummig",
         "flummigt",
@@ -6148,6 +6169,10 @@
         "färgat",
         "färgade"
     ],
+    "färgblind": [
+        "färgblint",
+        "färgblinda"
+    ],
     "färgglad": [
         "färgglad",
         "färgglatt",
@@ -6254,6 +6279,10 @@
         "föraktfull",
         "föraktfullt",
         "föraktfulla"
+    ],
+    "föraktlig": [
+        "föraktligt",
+        "föraktliga"
     ],
     "förargad": [
         "förargad",
@@ -7223,6 +7252,10 @@
         "genompyrt",
         "genompyrda"
     ],
+    "genomsiktlig": [
+        "genomsiktligt",
+        "genomsiktliga"
+    ],
     "genomskinlig": [
         "genomskinlig",
         "genomskinligt",
@@ -7477,6 +7510,13 @@
     ],
     "god": [
         "gott",
+        "goda",
+        "godare",
+        "bättre",
+        "godast",
+        "bäst",
+        "godan",
+        "gott",
         "goa",
         "goare",
         "goast"
@@ -7633,7 +7673,6 @@
         "gripande"
     ],
     "gripen": [
-        "gripen",
         "gripet",
         "gripna"
     ],
@@ -8700,6 +8739,10 @@
         "hypotetisk",
         "hypotetiskt",
         "hypotetiska"
+    ],
+    "hysterisk": [
+        "hysteriskt",
+        "hysteriska"
     ],
     "hyvens": [
         "hyvens"
@@ -10502,6 +10545,10 @@
     "kanon": [
         "kanon"
     ],
+    "kanonisk": [
+        "kanoniskt",
+        "kanoniska"
+    ],
     "kantig": [
         "kantig",
         "kantigt",
@@ -10526,6 +10573,10 @@
         "kapillär",
         "kapillärt",
         "kapillära"
+    ],
+    "kapital": [
+        "kapitalt",
+        "kapitala"
     ],
     "kapitalintensiv": [
         "kapitalintensiv",
@@ -10666,7 +10717,6 @@
         "kinestetiska"
     ],
     "kinkig": [
-        "kinkig",
         "kinkigt",
         "kinkiga"
     ],
@@ -11084,7 +11134,6 @@
     ],
     "kompakt": [
         "kompakt",
-        "kompakt",
         "kompakta"
     ],
     "kompatibel": [
@@ -11116,6 +11165,10 @@
         "komplicerad",
         "komplicerat",
         "komplicerade"
+    ],
+    "kompromisslös": [
+        "kompromisslöst",
+        "kompromisslösa"
     ],
     "koncentrisk": [
         "koncentrisk",
@@ -11444,6 +11497,10 @@
         "kosmiskt",
         "kosmiska"
     ],
+    "kostbar": [
+        "kostbart",
+        "kostbara"
+    ],
     "kostnadsfri": [
         "kostnadsfri",
         "kostnadsfritt",
@@ -11507,6 +11564,10 @@
         "kreativ",
         "kreativt",
         "kreativa"
+    ],
+    "krigisk": [
+        "krigiskt",
+        "krigiska"
     ],
     "kriminell": [
         "kriminell",
@@ -11740,6 +11801,10 @@
         "kupig",
         "kupigt",
         "kupiga"
+    ],
+    "kuppartad": [
+        "kuppartat",
+        "kuppartade"
     ],
     "kurant": [
         "kurant",
@@ -12060,6 +12125,14 @@
         "laglig",
         "lagligt",
         "lagliga"
+    ],
+    "laglydig": [
+        "laglydigt",
+        "laglydiga"
+    ],
+    "laglös": [
+        "laglöst",
+        "laglösa"
     ],
     "lagom": [
         "lagom"
@@ -13291,6 +13364,10 @@
         "magiskt",
         "magiska"
     ],
+    "magistral": [
+        "magistralt",
+        "magistrala"
+    ],
     "magnetisk": [
         "magnetisk",
         "magnetiskt",
@@ -13751,6 +13828,9 @@
         "mesigt",
         "mesiga"
     ],
+    "mest": [
+        "mesta"
+    ],
     "metabol": [
         "metabol",
         "metabolt",
@@ -13804,6 +13884,10 @@
         "milsvid",
         "milsvitt",
         "milsvida"
+    ],
+    "mindervärdig": [
+        "mindervärdigt",
+        "mindervärdiga"
     ],
     "minderårig": [
         "minderårig",
@@ -14033,6 +14117,13 @@
         "monetärt",
         "monetära"
     ],
+    "mongolisk": [
+        "mongoliskt",
+        "mongoliska"
+    ],
+    "mongoloid": [
+        "mongoloida"
+    ],
     "monogam": [
         "monogam",
         "monogamt",
@@ -14254,6 +14345,10 @@
         "mysig",
         "mysigt",
         "mysiga"
+    ],
+    "mysteriös": [
+        "mysteriöst",
+        "mysteriösa"
     ],
     "mystisk": [
         "mystisk",
@@ -14916,7 +15011,6 @@
         "nitiska"
     ],
     "njutbar": [
-        "njutbar",
         "njutbart",
         "njutbara"
     ],
@@ -15103,6 +15197,10 @@
         "nyutkommet",
         "nyutkomna"
     ],
+    "nyvunnen": [
+        "nyvunnet",
+        "nyvunna"
+    ],
     "nämnvärd": [
         "nämnvärd",
         "nämnvärt",
@@ -15201,47 +15299,38 @@
         "nödiga"
     ],
     "nödtorftig": [
-        "nödtorftig",
         "nödtorftigt",
         "nödtorftiga"
     ],
     "nödvändig": [
-        "nödvändig",
         "nödvändigt",
         "nödvändiga"
     ],
     "nöjaktig": [
-        "nöjaktig",
         "nöjaktigt",
         "nöjaktiga"
     ],
     "nöjd": [
-        "nöjd",
         "nöjt",
         "nöjda"
     ],
     "nöjeslysten": [
-        "nöjeslysten",
         "nöjeslystet",
         "nöjeslystna"
     ],
     "nöjsam": [
-        "nöjsam",
         "nöjsamt",
         "nöjsamma"
     ],
     "nördig": [
-        "nördig",
         "nördigt",
         "nördiga"
     ],
     "oacceptabel": [
-        "oacceptabel",
         "oacceptabelt",
         "oacceptabla"
     ],
     "oaktsam": [
-        "oaktsam",
         "oaktsamt",
         "oaktsamma"
     ],
@@ -15269,6 +15358,10 @@
         "oantagbar",
         "oantagbart",
         "oantagbara"
+    ],
+    "oaptitlig": [
+        "oaptitligt",
+        "oaptitliga"
     ],
     "oartig": [
         "oartig",
@@ -16912,6 +17005,10 @@
         "orimligt",
         "orimliga"
     ],
+    "orimmad": [
+        "orimmat",
+        "orimmade"
+    ],
     "orkeslös": [
         "orkeslös",
         "orkeslöst",
@@ -16983,7 +17080,6 @@
         "orörliga"
     ],
     "osagd": [
-        "osagd",
         "osagt",
         "osagda"
     ],
@@ -17108,6 +17204,10 @@
         "oskönt",
         "osköna"
     ],
+    "osmaklig": [
+        "osmakligt",
+        "osmakliga"
+    ],
     "osmansk": [
         "osmansk",
         "osmanskt",
@@ -17147,6 +17247,10 @@
         "ostyrig",
         "ostyrigt",
         "ostyriga"
+    ],
+    "ostämd": [
+        "ostämt",
+        "ostämda"
     ],
     "ostörd": [
         "ostörd",
@@ -17455,7 +17559,6 @@
         "ovanstående"
     ],
     "ovarsam": [
-        "ovarsam",
         "ovarsamt",
         "ovarsamma"
     ],
@@ -17786,6 +17889,10 @@
         "pedagogiskt",
         "pedagogiska"
     ],
+    "pedantisk": [
+        "pedantiskt",
+        "pedantiska"
+    ],
     "pelagisk": [
         "pelagisk",
         "pelagiskt",
@@ -17926,6 +18033,10 @@
         "pikant",
         "pikanta"
     ],
+    "pillig": [
+        "pilligt",
+        "pilliga"
+    ],
     "pilsnabb": [
         "pilsnabb",
         "pilsnabbt",
@@ -17992,10 +18103,18 @@
         "pjåskigt",
         "pjåskiga"
     ],
+    "pjunkig": [
+        "pjunkigt",
+        "pjunkiga"
+    ],
     "pladdrig": [
         "pladdrig",
         "pladdrigt",
         "pladdriga"
+    ],
+    "plakat": [
+        "plakat",
+        "plakata"
     ],
     "plan": [
         "plan",
@@ -18079,6 +18198,10 @@
         "plural",
         "pluralt",
         "plurala"
+    ],
+    "pluralistisk": [
+        "pluralistiskt",
+        "pluralistiska"
     ],
     "plågsam": [
         "plågsam",
@@ -18517,6 +18640,10 @@
         "publikt",
         "publika"
     ],
+    "puckad": [
+        "puckat",
+        "puckade"
+    ],
     "pucklig": [
         "pucklig",
         "puckligt",
@@ -18694,6 +18821,9 @@
         "rakryggad",
         "rakryggat",
         "rakryggade"
+    ],
+    "raljant": [
+        "raljanta"
     ],
     "ram": [
         "ram",
@@ -18932,6 +19062,10 @@
         "relativt",
         "relativa"
     ],
+    "relativistisk": [
+        "relativistiskt",
+        "relativistiska"
+    ],
     "relevant": [
         "relevant",
         "relevant",
@@ -18971,6 +19105,10 @@
         "renhårig",
         "renhårigt",
         "renhåriga"
+    ],
+    "renlig": [
+        "renligt",
+        "renliga"
     ],
     "renlärig": [
         "renlärig",
@@ -19568,6 +19706,10 @@
         "rött",
         "röda"
     ],
+    "rödblind": [
+        "rödblint",
+        "rödblinda"
+    ],
     "rödbrokig": [
         "rödbrokig",
         "rödbrokigt",
@@ -19885,7 +20027,6 @@
         "sataniska"
     ],
     "scenisk": [
-        "scenisk",
         "sceniskt",
         "sceniska"
     ],
@@ -19953,6 +20094,10 @@
         "sedig",
         "sedigt",
         "sediga"
+    ],
+    "sedimentär": [
+        "sedimentärt",
+        "sedimentära"
     ],
     "sedlig": [
         "sedlig",
@@ -21487,6 +21632,10 @@
         "snällt",
         "snälla"
     ],
+    "snärtig": [
+        "snärtigt",
+        "snärtiga"
+    ],
     "snäv": [
         "snävt",
         "snäva",
@@ -22030,6 +22179,10 @@
         "stingslig",
         "stingsligt",
         "stingsliga"
+    ],
+    "stinn": [
+        "stint",
+        "stinna"
     ],
     "stjärnspäckad": [
         "stjärnspäckad",
@@ -23373,7 +23526,6 @@
         "tjurskalliga"
     ],
     "tjusig": [
-        "tjusig",
         "tjusigt",
         "tjusiga"
     ],
@@ -23528,6 +23680,10 @@
         "transoceanskt",
         "transoceanska"
     ],
+    "transparent": [
+        "transparent",
+        "transparenta"
+    ],
     "transportabel": [
         "transportabel",
         "transportabelt",
@@ -23552,6 +23708,14 @@
         "trefaldig",
         "trefaldigt",
         "trefaldiga"
+    ],
+    "trekantig": [
+        "trekantigt",
+        "trekantiga"
+    ],
+    "tresiffrig": [
+        "tresiffrigt",
+        "tresiffriga"
     ],
     "trevande": [
         "trevande"
@@ -23792,6 +23956,10 @@
         "tunt",
         "tunna"
     ],
+    "tunnare": [
+        "tunt",
+        "tunna"
+    ],
     "tunnsådd": [
         "tunnsådd",
         "tunnsått",
@@ -23929,6 +24097,10 @@
         "tvåsam",
         "tvåsamt",
         "tvåsamma"
+    ],
+    "tvåsiffrig": [
+        "tvåsiffrigt",
+        "tvåsiffriga"
     ],
     "tvåspråkig": [
         "tvåspråkig",
@@ -24109,6 +24281,10 @@
         "undergivet",
         "undergivna"
     ],
+    "underhaltig": [
+        "underhaltigt",
+        "underhaltiga"
+    ],
     "underhållande": [
         "underhållande"
     ],
@@ -24216,6 +24392,10 @@
         "ungefärlig",
         "ungefärligt",
         "ungefärliga"
+    ],
+    "ungsvensk": [
+        "ungsvenskt",
+        "ungsvenska"
     ],
     "uniform": [
         "uniform",
@@ -26208,6 +26388,10 @@
         "vältaligt",
         "vältaliga"
     ],
+    "vältränad": [
+        "vältränat",
+        "vältränade"
+    ],
     "välunderrättad": [
         "välunderrättad",
         "välunderrättat",
@@ -26217,6 +26401,18 @@
         "väluppfostrad",
         "väluppfostrat",
         "väluppfostrade"
+    ],
+    "välutbildad": [
+        "välutbildat",
+        "välutbildade"
+    ],
+    "välutrustad": [
+        "välutrustat",
+        "välutrustade"
+    ],
+    "välutvecklad": [
+        "välutvecklat",
+        "välutvecklade"
     ],
     "välvald": [
         "välvald",

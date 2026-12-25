@@ -370,7 +370,7 @@
         "anföll",
         "anfallit",
         "anfallen",
-        "anfallna,",
+        "anfallna",
         "anfaller"
     ],
     "anfräta": [
@@ -387,7 +387,7 @@
     "anföra": [
         "anföra",
         "anförde",
-        "anfört,",
+        "anfört",
         "anför"
     ],
     "anförtro": [
@@ -405,17 +405,17 @@
     ],
     "ange": [
         "ange",
-        "angav,",
-        "angett,",
+        "angav",
+        "angett",
         "angiven",
-        "angivna,",
+        "angivna",
         "anger",
         "åld.",
         "angiva",
-        "angav,",
-        "angivit,",
+        "angav",
+        "angivit",
         "angiven",
-        "angivna,",
+        "angivna",
         "angiver"
     ],
     "angla": [
@@ -488,7 +488,7 @@
         "anknöt",
         "anknutit",
         "anknuten",
-        "anknutna,",
+        "anknutna",
         "anknyter"
     ],
     "ankomma": [
@@ -546,13 +546,13 @@
     "anmäla": [
         "anmäla",
         "anmälde",
-        "anmält,",
+        "anmält",
         "anmäler"
     ],
     "anmärka": [
         "anmärka",
         "anmärkte",
-        "anmärkt,",
+        "anmärkt",
         "anmärker"
     ],
     "annektera": [
@@ -634,7 +634,7 @@
     "anse": [
         "anse",
         "ansåg",
-        "ansett,",
+        "ansett",
         "anser"
     ],
     "anskaffa": [
@@ -680,7 +680,7 @@
     "anstränga": [
         "anstränga",
         "ansträngde",
-        "ansträngt,",
+        "ansträngt",
         "anstränger"
     ],
     "anstränga sig": [
@@ -730,14 +730,14 @@
         "antog",
         "antagit",
         "antagen",
-        "antagna,",
+        "antagna",
         "antar",
         "åld.",
         "antaga",
         "antog",
         "antagit",
         "antagen",
-        "antagna,",
+        "antagna",
         "antager"
     ],
     "antasta": [
@@ -789,7 +789,7 @@
     "antyda": [
         "antyda",
         "antydde",
-        "antytt,",
+        "antytt",
         "antyder"
     ],
     "antända": [
@@ -811,7 +811,7 @@
     "använda": [
         "använda",
         "använde",
-        "använt,",
+        "använt",
         "använder"
     ],
     "använda sig": [
@@ -1085,6 +1085,10 @@
         "auskulterade",
         "auskulterat"
     ],
+    "autokorrigera": [
+        "autokorrigerade",
+        "autokorrigerat"
+    ],
     "automatisera": [
         "automatisera",
         "automatiserade",
@@ -1113,7 +1117,7 @@
     "avbeställa": [
         "avbeställa",
         "avbeställde",
-        "avbeställt,",
+        "avbeställt",
         "avbeställer"
     ],
     "avbetala": [
@@ -1322,7 +1326,7 @@
     "avhjälpa": [
         "avhjälpa",
         "avhjälpte",
-        "avhjälpt,",
+        "avhjälpt",
         "avhjälper"
     ],
     "avhysa": [
@@ -1538,7 +1542,7 @@
     "avlägga": [
         "avlägga",
         "avlade",
-        "avlagt,",
+        "avlagt",
         "avlägger"
     ],
     "avlägsna": [
@@ -1578,7 +1582,7 @@
     "avlöpa": [
         "avlöpa",
         "avlöpte",
-        "avlöpt,",
+        "avlöpt",
         "avlöper"
     ],
     "avlösa": [
@@ -1755,7 +1759,7 @@
     "avse": [
         "avse",
         "avsåg",
-        "avsett,",
+        "avsett",
         "avser"
     ],
     "avsegla": [
@@ -1845,11 +1849,10 @@
         "avslog",
         "avslagit",
         "avslagen",
-        "avslagna,",
+        "avslagna",
         "avslår"
     ],
     "avslöja": [
-        "avslöja",
         "avslöjade",
         "avslöjat"
     ],
@@ -1929,7 +1932,7 @@
     "avstyrka": [
         "avstyrka",
         "avstyrkte",
-        "avstyrkt,",
+        "avstyrkt",
         "avstyrker"
     ],
     "avställa": [
@@ -1947,13 +1950,13 @@
     "avstänga": [
         "avstänga",
         "avstängde",
-        "avstängt,",
+        "avstängt",
         "avstänger"
     ],
     "avstå": [
         "avstå",
         "avstod",
-        "avstått,",
+        "avstått",
         "avstår"
     ],
     "avstöra": [
@@ -2197,7 +2200,7 @@
     "avvända": [
         "avvända",
         "avvände",
-        "avvänt,",
+        "avvänt",
         "avvänder"
     ],
     "avvänja": [
@@ -2214,7 +2217,7 @@
     "avvärja": [
         "avvärja",
         "avvärjde",
-        "avvärjt,",
+        "avvärjt",
         "avvärjer"
     ],
     "avyttra": [
@@ -2227,7 +2230,7 @@
         "avåt",
         "avätit",
         "aväten",
-        "avätna,",
+        "avätna",
         "aväter"
     ],
     "axiomatisera": [
@@ -2536,14 +2539,14 @@
         "bedrog",
         "bedragit",
         "bedragen",
-        "bedragna,",
+        "bedragna",
         "bedrar",
         "åld.",
         "bedraga",
         "bedrog",
         "bedragit",
         "bedragen",
-        "bedragna,",
+        "bedragna",
         "bedrager"
     ],
     "bedra sig": [
@@ -2612,8 +2615,6 @@
         "befar"
     ],
     "befatta sig": [
-        "befatta",
-        "sig",
         "befattade",
         "befattat"
     ],
@@ -2621,7 +2622,7 @@
         "befinna",
         "sig",
         "befann",
-        "befunnit,",
+        "befunnit",
         "befinner"
     ],
     "befinnas": [
@@ -2730,7 +2731,7 @@
     "begripa": [
         "begripa",
         "begrep",
-        "begripit,",
+        "begripit",
         "begriper"
     ],
     "begripa sig på": [
@@ -2738,7 +2739,7 @@
         "sig",
         "på",
         "begrep",
-        "begripit,",
+        "begripit",
         "begriper"
     ],
     "begrunda": [
@@ -2774,7 +2775,7 @@
     "begära": [
         "begära",
         "begärde",
-        "begärt,",
+        "begärt",
         "begär"
     ],
     "begå": [
@@ -2881,11 +2882,11 @@
     "bekläda": [
         "bekläda",
         "beklädde",
-        "beklätt,",
+        "beklätt",
         "bekläder",
         "beklä",
         "be­klädde",
-        "be­klätt,",
+        "be­klätt",
         "be­klär"
     ],
     "beknipa sig": [
@@ -2954,7 +2955,7 @@
     "bekänna": [
         "bekänna",
         "bekände",
-        "bekänt,",
+        "bekänt",
         "bekänner"
     ],
     "bekänna sig": [
@@ -2994,7 +2995,7 @@
         "beljög",
         "beljugit",
         "beljugen",
-        "beljugna,",
+        "beljugna",
         "beljuger"
     ],
     "belysa": [
@@ -3145,7 +3146,7 @@
     "bero": [
         "bero",
         "berodde",
-        "berott,",
+        "berott",
         "beror"
     ],
     "berusa": [
@@ -3177,7 +3178,7 @@
     "beröra": [
         "beröra",
         "berörde",
-        "berört,",
+        "berört",
         "berör"
     ],
     "beröva": [
@@ -3424,16 +3425,16 @@
     ],
     "bestrida": [
         "bestrida",
-        "bestred,",
+        "bestred",
         "bestridit",
         "el.",
-        "bestritt,",
+        "bestritt",
         "bestriden",
         "el.",
-        "bestridd,",
+        "bestridd",
         "bestridna",
         "el.",
-        "bestridda,",
+        "bestridda",
         "bestrider"
     ],
     "bestryka": [
@@ -3464,19 +3465,19 @@
     "bestyrka": [
         "bestyrka",
         "bestyrkte",
-        "bestyrkt,",
+        "bestyrkt",
         "bestyrker"
     ],
     "beställa": [
         "beställa",
         "beställde",
-        "beställt,",
+        "beställt",
         "beställer"
     ],
     "bestämma": [
         "bestämma",
         "bestämde",
-        "bestämt,",
+        "bestämt",
         "bestämmer"
     ],
     "bestämma sig": [
@@ -3528,7 +3529,7 @@
     "beså": [
         "beså",
         "besådde",
-        "besått,",
+        "besått",
         "besår"
     ],
     "besöka": [
@@ -3558,10 +3559,10 @@
         "betala",
         "betalade",
         "äv.",
-        "betalte,",
+        "betalte",
         "betalat",
         "el.",
-        "betalt,",
+        "betalt",
         "betalar"
     ],
     "betala av": [
@@ -3586,7 +3587,7 @@
         "bete",
         "sig",
         "betedde",
-        "betett,",
+        "betett",
         "beter"
     ],
     "beteckna": [
@@ -3930,7 +3931,7 @@
         "bita",
         "ifrån",
         "bet",
-        "bitit,",
+        "bitit",
         "biter"
     ],
     "bita ifrån sig": [
@@ -3971,7 +3972,7 @@
         "bjöd",
         "bjudit",
         "bjuden",
-        "bjudna,",
+        "bjudna",
         "bjuder"
     ],
     "bjuda emot": [
@@ -4124,6 +4125,10 @@
         "blinka",
         "blinkade",
         "blinkat"
+    ],
+    "blippa": [
+        "blippade",
+        "blippat"
     ],
     "blixtra": [
         "blixtra",
@@ -4279,7 +4284,7 @@
     "blåsa": [
         "blåsa",
         "blåste",
-        "blåst,",
+        "blåst",
         "blåser"
     ],
     "blåsa an": [
@@ -4546,7 +4551,7 @@
         "bosätta",
         "sig",
         "bosatte",
-        "bosatt,",
+        "bosatt",
         "bosätter"
     ],
     "bota": [
@@ -4611,11 +4616,11 @@
     "breda": [
         "breda",
         "bredde",
-        "brett,",
+        "brett",
         "breder",
         "bre",
         "bredde",
-        "brett,",
+        "brett",
         "brer"
     ],
     "breda ut": [
@@ -4631,11 +4636,11 @@
     "breda ut sig": [
         "breda ut sig",
         "bredde",
-        "brett,",
+        "brett",
         "breder",
         "bre ut sig",
         "bredde",
-        "brett,",
+        "brett",
         "brer"
     ],
     "bredda": [
@@ -4678,10 +4683,10 @@
         "bringa",
         "bringade",
         "el.",
-        "bragte,",
+        "bragte",
         "bringat",
         "el.",
-        "bragt,",
+        "bragt",
         "bringar"
     ],
     "brinna": [
@@ -4696,7 +4701,7 @@
         "brinna",
         "av",
         "brann",
-        "brunnit,",
+        "brunnit",
         "brinner"
     ],
     "brisera": [
@@ -4709,7 +4714,7 @@
         "brast",
         "brustit",
         "brusten",
-        "brustna,",
+        "brustna",
         "brister"
     ],
     "brodda": [
@@ -4870,7 +4875,7 @@
         "bryta",
         "samman",
         "bröt",
-        "brutit,",
+        "brutit",
         "bryter"
     ],
     "bryta sig": [
@@ -4986,7 +4991,7 @@
     "brås": [
         "brås",
         "bråddes",
-        "bråtts,",
+        "bråtts",
         "brås"
     ],
     "bröa": [
@@ -5059,8 +5064,6 @@
         "buktalat"
     ],
     "bulla upp": [
-        "bulla",
-        "upp",
         "bullade",
         "bullat"
     ],
@@ -5141,7 +5144,7 @@
     "bygga": [
         "bygga",
         "byggde",
-        "byggt,",
+        "byggt",
         "bygger"
     ],
     "bygga samman": [
@@ -5173,7 +5176,7 @@
     "byta": [
         "byta",
         "bytte",
-        "bytt,",
+        "bytt",
         "byter"
     ],
     "byta av": [
@@ -5241,7 +5244,7 @@
     "bälteslägga": [
         "bälteslägga",
         "bälteslade",
-        "bälteslagt,",
+        "bälteslagt",
         "bälteslägger"
     ],
     "bänka sig": [
@@ -5260,7 +5263,7 @@
         "bar",
         "burit",
         "buren",
-        "burna,",
+        "burna",
         "bär"
     ],
     "bära av": [
@@ -5282,7 +5285,7 @@
         "sig",
         "åt",
         "bar",
-        "burit,",
+        "burit",
         "bär"
     ],
     "bärga": [
@@ -5336,7 +5339,7 @@
     "böja": [
         "böja",
         "böjde",
-        "böjt,",
+        "böjt",
         "böjer"
     ],
     "böja sig": [
@@ -5383,7 +5386,7 @@
     "böra": [
         "böra",
         "borde",
-        "bort,",
+        "bort",
         "bör"
     ],
     "börja": [
@@ -5798,6 +5801,10 @@
         "deducerade",
         "deducerat"
     ],
+    "deffa": [
+        "deffade",
+        "deffat"
+    ],
     "defilera": [
         "defilera",
         "defilerade",
@@ -5937,17 +5944,17 @@
     ],
     "delge": [
         "delge",
-        "delgav,",
-        "delgett,",
+        "delgav",
+        "delgett",
         "delgiven",
-        "delgivna,",
+        "delgivna",
         "delger",
         "åld.",
         "delgiva",
-        "delgav,",
-        "delgivit,",
+        "delgav",
+        "delgivit",
         "delgiven",
-        "delgivna,",
+        "delgivna",
         "delgiver"
     ],
     "delta": [
@@ -6487,7 +6494,6 @@
         "dokumenterat"
     ],
     "domdera": [
-        "domdera",
         "domderade",
         "domderat"
     ],
@@ -6628,7 +6634,7 @@
         "dra",
         "sig",
         "drog",
-        "dragit,",
+        "dragit",
         "drar"
     ],
     "dra till": [
@@ -7029,7 +7035,6 @@
         "dukat"
     ],
     "dumpa": [
-        "dumpa",
         "dumpade",
         "dumpat"
     ],
@@ -7285,13 +7290,13 @@
         "efterhöll",
         "efterhållit",
         "efterhållen",
-        "efterhållna,",
+        "efterhållna",
         "efterhåller"
     ],
     "efterhöra": [
         "efterhöra",
         "efterhörde",
-        "efterhört,",
+        "efterhört",
         "efterhör"
     ],
     "efterkomma": [
@@ -7549,7 +7554,7 @@
         "erbjöd",
         "erbjudit",
         "erbjuden",
-        "erbjudna,",
+        "erbjudna",
         "erbjuder"
     ],
     "erbjuda sig": [
@@ -7587,7 +7592,7 @@
     "erkänna": [
         "erkänna",
         "erkände",
-        "erkänt,",
+        "erkänt",
         "erkänner"
     ],
     "erkänna sig": [
@@ -7702,6 +7707,10 @@
         "exercerade",
         "exercerat"
     ],
+    "exhalera": [
+        "exhalerade",
+        "exhalerat"
+    ],
     "existera": [
         "existera",
         "existerade",
@@ -7763,7 +7772,6 @@
         "exproprierat"
     ],
     "extendera": [
-        "extendera",
         "extenderade",
         "extenderat"
     ],
@@ -7916,7 +7924,7 @@
     "fastlägga": [
         "fastlägga",
         "fastlade",
-        "fastlagt,",
+        "fastlagt",
         "fastlägger"
     ],
     "fastna": [
@@ -7929,8 +7937,7 @@
         "fastslagit",
         "fastslagen",
         "fastslagna",
-        "fastslår",
-        "fastslå"
+        "fastslår"
     ],
     "fastställa": [
         "fastställa",
@@ -7998,7 +8005,7 @@
     "felsöka": [
         "felsöka",
         "felsökte",
-        "felsökt,",
+        "felsökt",
         "felsöker"
     ],
     "fermentera": [
@@ -8756,11 +8763,10 @@
     "framföra": [
         "framföra",
         "framförde",
-        "framfört,",
+        "framfört",
         "framför"
     ],
     "framgå": [
-        "framgå",
         "framgick",
         "framgått",
         "framgången",
@@ -8796,7 +8802,7 @@
         "framkom",
         "framkommit",
         "framkommen",
-        "framkomna,",
+        "framkomna",
         "framkommer"
     ],
     "framleva": [
@@ -8854,20 +8860,20 @@
     "framträda": [
         "framträda",
         "framträdde",
-        "framträtt,",
+        "framträtt",
         "framträder"
     ],
     "framtvinga": [
         "framtvinga",
         "framtvingade",
         "äv.",
-        "framtvang,",
+        "framtvang",
         "framtvingat",
         "äv.",
-        "framtvungit,",
+        "framtvungit",
         "framtvingad",
         "äv.",
-        "framtvungen,",
+        "framtvungen",
         "framtvingade",
         "äv.",
         "framtvungna"
@@ -8879,22 +8885,26 @@
     ],
     "framväxa": [
         "framväxa",
-        "framväxte,",
+        "framväxte",
         "framvuxit",
         "el.",
-        "framväxt,",
+        "framväxt",
         "framvuxen",
         "el.",
-        "framväxt,",
+        "framväxt",
         "framvuxna",
         "el.",
-        "framväxta,",
+        "framväxta",
         "framväxer"
     ],
     "frasa": [
         "frasa",
         "frasade",
         "frasat"
+    ],
+    "frasera": [
+        "fraserade",
+        "fraserat"
     ],
     "freda": [
         "freda",
@@ -9495,7 +9505,7 @@
     "föra": [
         "föra",
         "förde",
-        "fört,",
+        "fört",
         "för"
     ],
     "föra bort": [
@@ -9680,7 +9690,6 @@
         "förbilligat"
     ],
     "förbinda": [
-        "förbinda",
         "förband",
         "förbundit",
         "förbunden",
@@ -10158,7 +10167,7 @@
     "företräda": [
         "företräda",
         "företrädde",
-        "företrätt,",
+        "företrätt",
         "företräder"
     ],
     "förevara": [
@@ -10237,7 +10246,7 @@
         "förflöt",
         "förflutit",
         "förfluten",
-        "förflutna,",
+        "förflutna",
         "förflyter"
     ],
     "förflytta": [
@@ -10258,7 +10267,7 @@
     "förfrysa": [
         "förfrysa",
         "förfrös",
-        "förfrusit,",
+        "förfrusit",
         "förfryser"
     ],
     "förfrämliga": [
@@ -10506,7 +10515,7 @@
     "förhöja": [
         "förhöja",
         "förhöjde",
-        "förhöjt,",
+        "förhöjt",
         "förhöjer"
     ],
     "förhöra": [
@@ -10682,7 +10691,7 @@
     "förleda": [
         "förleda",
         "förledde",
-        "förlett,",
+        "förlett",
         "förleder"
     ],
     "förlika": [
@@ -10782,7 +10791,7 @@
     "förlänga": [
         "förlänga",
         "förlängde",
-        "förlängt,",
+        "förlängt",
         "förlänger"
     ],
     "förläsa sig": [
@@ -10797,7 +10806,7 @@
         "förlät",
         "förlåtit",
         "förlåten",
-        "förlåtna,",
+        "förlåtna",
         "förlåter"
     ],
     "förlöjliga": [
@@ -10868,7 +10877,7 @@
     "förmäla": [
         "förmäla",
         "förmälde",
-        "förmält,",
+        "förmält",
         "förmäler"
     ],
     "förmäla sig": [
@@ -10899,7 +10908,7 @@
     "förmå": [
         "förmå",
         "förmådde",
-        "förmått,",
+        "förmått",
         "förmår"
     ],
     "förmå sig": [
@@ -10939,7 +10948,7 @@
         "förnam",
         "förnummit",
         "förnummen",
-        "förnumna,",
+        "förnumna",
         "förnimmer"
     ],
     "förnya": [
@@ -11055,7 +11064,7 @@
         "förrann",
         "förrunnit",
         "förrunnen",
-        "förrunna,",
+        "förrunna",
         "förrinner"
     ],
     "förruttna": [
@@ -11145,7 +11154,7 @@
         "försiggick",
         "försiggått",
         "försiggången",
-        "försiggångna,",
+        "försiggångna",
         "försiggår"
     ],
     "försilvra": [
@@ -11194,7 +11203,7 @@
         "försköt",
         "förskjutit",
         "förskjuten",
-        "förskjutna,",
+        "förskjutna",
         "förskjuter"
     ],
     "förskona": [
@@ -11557,7 +11566,7 @@
     "försöka": [
         "försöka",
         "försökte",
-        "försökt,",
+        "försökt",
         "försöker"
     ],
     "försöka sig på": [
@@ -11565,13 +11574,13 @@
         "sig",
         "på",
         "försökte",
-        "försökt,",
+        "försökt",
         "försöker"
     ],
     "försörja": [
         "försörja",
         "försörjde",
-        "försörjt,",
+        "försörjt",
         "försörjer"
     ],
     "förta": [
@@ -11769,10 +11778,10 @@
         "förtälja",
         "förtäljde",
         "äv.",
-        "förtalde,",
+        "förtalde",
         "förtäljt",
         "äv.",
-        "förtalt,",
+        "förtalt",
         "förtäljer"
     ],
     "förtänka": [
@@ -11784,7 +11793,7 @@
     "förtära": [
         "förtära",
         "förtärde",
-        "förtärt,",
+        "förtärt",
         "förtär"
     ],
     "förtäta": [
@@ -11795,7 +11804,7 @@
     "förtöja": [
         "förtöja",
         "förtöjde",
-        "förtöjt,",
+        "förtöjt",
         "förtöjer"
     ],
     "förtörna": [
@@ -11862,7 +11871,7 @@
     "förutsätta": [
         "förutsätta",
         "förutsatte",
-        "förutsatt,",
+        "förutsatt",
         "förutsätter"
     ],
     "förvalta": [
@@ -12056,7 +12065,6 @@
         "förälskat"
     ],
     "förändra": [
-        "förändra",
         "förändrade",
         "förändrat"
     ],
@@ -12124,7 +12132,7 @@
     "fösa": [
         "fösa",
         "föste",
-        "föst,",
+        "föst",
         "föser"
     ],
     "gadda ihop sig": [
@@ -12243,17 +12251,17 @@
     ],
     "ge": [
         "ge",
-        "gav,",
-        "gett,",
+        "gav",
+        "gett",
         "given",
-        "givna,",
+        "givna",
         "ger",
         "åld.",
         "giva",
-        "gav,",
-        "givit,",
+        "gav",
+        "givit",
         "given",
-        "givna,",
+        "givna",
         "giver"
     ],
     "ge efter": [
@@ -12441,7 +12449,7 @@
         "genomgick",
         "genomgått",
         "genomgången",
-        "genomgångna,",
+        "genomgångna",
         "genomgår"
     ],
     "genomkorsa": [
@@ -12466,7 +12474,7 @@
     "genomlysa": [
         "genomlysa",
         "genomlyste",
-        "genomlyst,",
+        "genomlyst",
         "genomlyser"
     ],
     "genomskåda": [
@@ -12625,7 +12633,7 @@
         "göt",
         "gjutit",
         "gjuten",
-        "gjutna,",
+        "gjutna",
         "gjuter"
     ],
     "gjuta av": [
@@ -12681,7 +12689,7 @@
         "gled",
         "glidit",
         "gliden",
-        "glidna,",
+        "glidna",
         "glider"
     ],
     "glimma": [
@@ -12802,7 +12810,7 @@
         "gned",
         "gnidit",
         "gniden",
-        "gnidna,",
+        "gnidna",
         "gnider"
     ],
     "gnissla": [
@@ -12860,7 +12868,7 @@
     "godkänna": [
         "godkänna",
         "godkände",
-        "godkänt,",
+        "godkänt",
         "godkänner"
     ],
     "godspela": [
@@ -12873,14 +12881,14 @@
         "godtog",
         "godtagit",
         "godtagen",
-        "godtagna,",
+        "godtagna",
         "godtar",
         "åld.",
         "godtaga",
         "godtog",
         "godtagit",
         "godtagen",
-        "godtagna,",
+        "godtagna",
         "godtager"
     ],
     "gola": [
@@ -12984,7 +12992,7 @@
     "gravsätta": [
         "gravsätta",
         "gravsatte",
-        "gravsatt,",
+        "gravsatt",
         "gravsätter"
     ],
     "greja": [
@@ -13041,7 +13049,7 @@
         "grep",
         "gripit",
         "gripen",
-        "gripna,",
+        "gripna",
         "griper"
     ],
     "gripa in": [
@@ -13079,7 +13087,8 @@
     "grotta ner sig": [
         "grottade",
         "grottat",
-        "grotta"
+        "grottade",
+        "grottat"
     ],
     "grovna": [
         "grovna",
@@ -13179,7 +13188,7 @@
     "gräma": [
         "gräma",
         "grämde",
-        "grämt,",
+        "grämt",
         "grämer"
     ],
     "gräma sig": [
@@ -13205,10 +13214,18 @@
         "gräver",
         "gräva"
     ],
+    "gräva ner sig": [
+        "grävde",
+        "grävt",
+        "gräver",
+        "grävde",
+        "grävt",
+        "gräver"
+    ],
     "gråta": [
         "gråta",
         "grät",
-        "gråtit,",
+        "gråtit",
         "gråter"
     ],
     "gråta ut": [
@@ -13301,7 +13318,7 @@
     "gälla": [
         "gälla",
         "gällde",
-        "gällt,",
+        "gällt",
         "gäller"
     ],
     "gänga": [
@@ -13335,7 +13352,7 @@
         "gick",
         "gått",
         "gången",
-        "gångna,",
+        "gångna",
         "går"
     ],
     "gå an": [
@@ -13385,7 +13402,7 @@
         "gå",
         "igenom",
         "gick",
-        "gått,",
+        "gått",
         "går"
     ],
     "gå ihop": [
@@ -13577,11 +13594,8 @@
         "haver"
     ],
     "ha för sig": [
-        "ha",
-        "för",
-        "sig",
         "hade",
-        "haft,",
+        "haft",
         "har"
     ],
     "ha sig": [
@@ -13790,6 +13804,10 @@
         "hanterade",
         "hanterat"
     ],
+    "harangera": [
+        "harangerade",
+        "harangerat"
+    ],
     "harkla sig": [
         "harkla",
         "sig",
@@ -13971,7 +13989,7 @@
         "hann",
         "hunnit",
         "hunnen",
-        "hunna,",
+        "hunna",
         "hinner"
     ],
     "hinna med": [
@@ -14017,7 +14035,7 @@
     "hjälpa": [
         "hjälpa",
         "hjälpte",
-        "hjälpt,",
+        "hjälpt",
         "hjälper"
     ],
     "hjälpa till": [
@@ -14378,7 +14396,7 @@
     "hända": [
         "hända",
         "hände",
-        "hänt,",
+        "hänt",
         "händer"
     ],
     "hänföra": [
@@ -14569,7 +14587,6 @@
         "håla"
     ],
     "hålla": [
-        "hålla",
         "höll",
         "hållit",
         "hållen",
@@ -14580,7 +14597,7 @@
         "hålla",
         "av",
         "höll",
-        "hållit,",
+        "hållit",
         "håller"
     ],
     "hålla efter": [
@@ -14602,7 +14619,7 @@
         "i",
         "sig",
         "höll",
-        "hållit,",
+        "hållit",
         "håller"
     ],
     "hålla igen": [
@@ -14637,7 +14654,7 @@
         "hålla",
         "på",
         "höll",
-        "hållit,",
+        "hållit",
         "håller"
     ],
     "hålla samman": [
@@ -14766,7 +14783,7 @@
     "höja": [
         "höja",
         "höjde",
-        "höjt,",
+        "höjt",
         "höjer"
     ],
     "höja sig": [
@@ -14878,7 +14895,7 @@
     "hövas": [
         "hövas",
         "hövdes",
-        "hövts,",
+        "hövts",
         "höves"
     ],
     "i tid och otid": [
@@ -15277,7 +15294,7 @@
     "införa": [
         "införa",
         "införde",
-        "infört,",
+        "infört",
         "inför"
     ],
     "införliva": [
@@ -15320,7 +15337,7 @@
     "ingripa": [
         "ingripa",
         "ingrep",
-        "ingripit,",
+        "ingripit",
         "ingriper"
     ],
     "ingå": [
@@ -15463,7 +15480,7 @@
     "inleda": [
         "inleda",
         "inledde",
-        "inlett,",
+        "inlett",
         "inleder"
     ],
     "inlemma": [
@@ -15496,7 +15513,7 @@
         "inlåta",
         "sig",
         "inlät",
-        "inlåtit,",
+        "inlåtit",
         "inlåter"
     ],
     "inlöpa": [
@@ -15600,7 +15617,7 @@
     "inreda": [
         "inreda",
         "inredde",
-        "inrett,",
+        "inrett",
         "inreder"
     ],
     "inregistrera": [
@@ -15669,7 +15686,7 @@
     "inse": [
         "inse",
         "insåg",
-        "insett,",
+        "insett",
         "inser"
     ],
     "inseminera": [
@@ -15797,7 +15814,7 @@
     "inställa": [
         "inställa",
         "inställde",
-        "inställt,",
+        "inställt",
         "inställer"
     ],
     "inställa sig": [
@@ -15849,14 +15866,14 @@
         "intog",
         "intagit",
         "intagen",
-        "intagna,",
+        "intagna",
         "intar",
         "åld.",
         "intaga",
         "intog",
         "intagit",
         "intagen",
-        "intagna,",
+        "intagna",
         "intager"
     ],
     "intala": [
@@ -15968,7 +15985,7 @@
     "inträda": [
         "inträda",
         "inträdde",
-        "inträtt,",
+        "inträtt",
         "inträder"
     ],
     "inträffa": [
@@ -16057,7 +16074,7 @@
     "invända": [
         "invända",
         "invände",
-        "invänt,",
+        "invänt",
         "invänder"
     ],
     "invänta": [
@@ -16689,7 +16706,6 @@
         "kategoriserat"
     ],
     "katta": [
-        "katta",
         "kattade",
         "kattat"
     ],
@@ -16956,7 +16972,7 @@
     "klargöra": [
         "klargöra",
         "klargjorde",
-        "klargjort,",
+        "klargjort",
         "klargör"
     ],
     "klarlägga": [
@@ -17169,12 +17185,12 @@
     ],
     "klyva": [
         "klyva",
-        "klöv,",
+        "klöv",
         "kluvit",
         "äv.",
-        "klyvt,",
+        "klyvt",
         "kluven",
-        "kluvna,",
+        "kluvna",
         "klyver"
     ],
     "klä": [
@@ -17280,7 +17296,7 @@
     "klösa": [
         "klösa",
         "klöste",
-        "klöst,",
+        "klöst",
         "klöser"
     ],
     "klösas": [
@@ -17692,7 +17708,6 @@
         "kombinerat"
     ],
     "komma": [
-        "komma",
         "kom",
         "kommit",
         "kommen",
@@ -17774,7 +17789,7 @@
     "komma in": [
         "komma in",
         "kom",
-        "kommit,",
+        "kommit",
         "kommer"
     ],
     "komma på": [
@@ -17821,7 +17836,6 @@
     ],
     "komma åt": [
         "komma",
-        "åt",
         "kom",
         "kommit",
         "kommer"
@@ -18162,7 +18176,6 @@
         "koppat"
     ],
     "koppla": [
-        "koppla",
         "kopplade",
         "kopplat"
     ],
@@ -18609,7 +18622,7 @@
     "kränka": [
         "kränka",
         "kränkte",
-        "kränkt,",
+        "kränkt",
         "kränker"
     ],
     "kräva": [
@@ -18709,7 +18722,7 @@
     "kunna": [
         "kunna",
         "kunde",
-        "kunnat,",
+        "kunnat",
         "kan"
     ],
     "kupa": [
@@ -18728,7 +18741,6 @@
         "kuppat"
     ],
     "kura": [
-        "kura",
         "kurade",
         "kurat"
     ],
@@ -18990,7 +19002,7 @@
         "känna",
         "igen",
         "kände",
-        "känt,",
+        "känt",
         "känner"
     ],
     "känna igen sig": [
@@ -19110,7 +19122,7 @@
     "köpa": [
         "köpa",
         "köpte",
-        "köpt,",
+        "köpt",
         "köper"
     ],
     "köpa in": [
@@ -19315,7 +19327,7 @@
         "landsteg",
         "landstigit",
         "landstigen",
-        "landstigna,",
+        "landstigna",
         "landstiger"
     ],
     "landsätta": [
@@ -19426,7 +19438,7 @@
     "leda": [
         "leda",
         "ledde",
-        "lett,",
+        "lett",
         "leder"
     ],
     "leda av": [
@@ -19439,7 +19451,7 @@
     "ledas": [
         "ledas",
         "leddes",
-        "letts,",
+        "letts",
         "leds"
     ],
     "ledigförklara": [
@@ -19463,7 +19475,6 @@
         "legerat"
     ],
     "legitimera": [
-        "legitimera",
         "legitimerade",
         "legitimerat"
     ],
@@ -19476,7 +19487,7 @@
     "leka": [
         "leka",
         "lekte",
-        "lekt,",
+        "lekt",
         "leker"
     ],
     "lemlästa": [
@@ -19533,10 +19544,10 @@
     ],
     "leva upp": [
         "leva upp",
-        "levde,",
+        "levde",
         "levt",
         "el.",
-        "levat,",
+        "levat",
         "lever"
     ],
     "leva ut": [
@@ -19598,14 +19609,12 @@
         "lierat"
     ],
     "lifta": [
-        "lifta",
         "liftade",
         "liftat"
     ],
     "ligga": [
-        "ligga",
         "låg",
-        "legat,",
+        "legat",
         "ligger"
     ],
     "ligga an": [
@@ -20113,7 +20122,7 @@
         "lyfta",
         "sig",
         "lyfte",
-        "lyft,",
+        "lyft",
         "lyfter"
     ],
     "lyfta ut": [
@@ -20142,7 +20151,7 @@
         "lysa",
         "igenom",
         "lyste",
-        "lyst,",
+        "lyst",
         "lyser"
     ],
     "lysa upp": [
@@ -20184,8 +20193,8 @@
         "lägga",
         "lade",
         "äv.",
-        "la,",
-        "lagt,",
+        "la",
+        "lagt",
         "lägger"
     ],
     "lägga an": [
@@ -20256,8 +20265,6 @@
         "lägger"
     ],
     "lägga om": [
-        "lägga",
-        "om",
         "lade",
         "lagt",
         "lägger"
@@ -20609,7 +20616,7 @@
     "löpa": [
         "löpa",
         "löpte",
-        "löpt,",
+        "löpt",
         "löper"
     ],
     "löpa in": [
@@ -20945,7 +20952,6 @@
         "medbringar"
     ],
     "meddela": [
-        "meddela",
         "meddelade",
         "meddelat"
     ],
@@ -20964,7 +20970,7 @@
     "medföra": [
         "medföra",
         "medförde",
-        "medfört,",
+        "medfört",
         "medför"
     ],
     "medge": [
@@ -21128,7 +21134,7 @@
     "minna": [
         "minna",
         "minde",
-        "mint,",
+        "mint",
         "minner"
     ],
     "minnas": [
@@ -21305,7 +21311,7 @@
     "misstänka": [
         "misstänka",
         "misstänkte",
-        "misstänkt,",
+        "misstänkt",
         "misstänker"
     ],
     "misstänkliggöra": [
@@ -21333,7 +21339,7 @@
         "mista",
         "miste",
         "äv.",
-        "mistade,",
+        "mistade",
         "mist",
         "äv.",
         "mistat"
@@ -21514,14 +21520,14 @@
     "motsäga": [
         "motsäga",
         "motsade",
-        "motsagt,",
+        "motsagt",
         "motsäger"
     ],
     "motsätta sig": [
         "motsätta",
         "sig",
         "motsatte",
-        "motsatt,",
+        "motsatt",
         "motsätter"
     ],
     "motta": [
@@ -21529,14 +21535,14 @@
         "mottog",
         "mottagit",
         "mottagen",
-        "mottagna,",
+        "mottagna",
         "mottar",
         "åld.",
         "mottaga",
         "mottog",
         "mottagit",
         "mottagen",
-        "mottagna,",
+        "mottagna",
         "mottager"
     ],
     "mottaga": [
@@ -21544,14 +21550,14 @@
         "mottog",
         "mottagit",
         "mottagen",
-        "mottagna,",
+        "mottagna",
         "mottar",
         "åld.",
         "mottaga",
         "mottog",
         "mottagit",
         "mottagen",
-        "mottagna,",
+        "mottagna",
         "mottager"
     ],
     "motverka": [
@@ -21730,7 +21736,7 @@
     "märka": [
         "märka",
         "märkte",
-        "märkt,",
+        "märkt",
         "märker"
     ],
     "märka ut": [
@@ -21738,6 +21744,10 @@
         "märkte",
         "märkt",
         "märker"
+    ],
+    "mäska": [
+        "mäskade",
+        "mäskat"
     ],
     "mässa": [
         "mässa",
@@ -22035,18 +22045,18 @@
         "nedbringa",
         "nedbringade",
         "äv.",
-        "nedbragte,",
+        "nedbragte",
         "nedbringat",
         "äv.",
-        "nedbragt,",
+        "nedbragt",
         "nedbringar",
         "nerbringa",
         "nerbringade",
         "äv.",
-        "nerbragte,",
+        "nerbragte",
         "nerbringat",
         "äv.",
-        "nerbragt,",
+        "nerbragt",
         "nerbringar"
     ],
     "nedgradera": [
@@ -22224,7 +22234,7 @@
     "niga": [
         "niga",
         "neg",
-        "nigit,",
+        "nigit",
         "niger"
     ],
     "nischa in": [
@@ -22447,7 +22457,7 @@
     "nämna": [
         "nämna",
         "nämnde",
-        "nämnt,",
+        "nämnt",
         "nämner"
     ],
     "näpsa": [
@@ -22536,7 +22546,7 @@
     "nöta": [
         "nöta",
         "nötte",
-        "nött,",
+        "nött",
         "nöter"
     ],
     "obducera": [
@@ -22647,7 +22657,7 @@
     "ombesörja": [
         "ombesörja",
         "ombesörjde",
-        "ombesörjt,",
+        "ombesörjt",
         "ombesörjer"
     ],
     "ombetro": [
@@ -22754,14 +22764,14 @@
         "omhändertog",
         "omhändertagit",
         "omhändertagen",
-        "omhändertagna,",
+        "omhändertagna",
         "omhändertar",
         "åld.",
         "omhändertaga",
         "omhändertog",
         "omhändertagit",
         "omhändertagen",
-        "omhändertagna,",
+        "omhändertagna",
         "omhändertager"
     ],
     "omhölja": [
@@ -22773,7 +22783,7 @@
     "omintetgöra": [
         "omintetgöra",
         "omintetgjorde",
-        "omintetgjort,",
+        "omintetgjort",
         "omintetgör"
     ],
     "omkomma": [
@@ -22781,7 +22791,7 @@
         "omkom",
         "omkommit",
         "omkommen",
-        "omkomna,",
+        "omkomna",
         "omkommer"
     ],
     "ommöblera": [
@@ -22792,7 +22802,7 @@
     "omnämna": [
         "omnämna",
         "omnämnde",
-        "omnämnt,",
+        "omnämnt",
         "omnämner"
     ],
     "omplacera": [
@@ -22804,6 +22814,10 @@
         "omplantera",
         "omplanterade",
         "omplanterat"
+    ],
+    "omplåstra": [
+        "omplåstrade",
+        "omplåstrat"
     ],
     "ompröva": [
         "ompröva",
@@ -22849,7 +22863,7 @@
         "omskar",
         "omskurit",
         "omskuren",
-        "omskurna,",
+        "omskurna",
         "omskär"
     ],
     "omsluta": [
@@ -22857,7 +22871,7 @@
         "omslöt",
         "omslutit",
         "omsluten",
-        "omslutna,",
+        "omslutna",
         "omsluter"
     ],
     "omspinna": [
@@ -23110,6 +23124,10 @@
         "oskadliggjorde",
         "oskadliggjort",
         "oskadliggör"
+    ],
+    "outa": [
+        "outade",
+        "outat"
     ],
     "oxidera": [
         "oxidera",
@@ -23595,7 +23613,7 @@
     "planlägga": [
         "planlägga",
         "planlade",
-        "planlagt,",
+        "planlagt",
         "planlägger"
     ],
     "planta": [
@@ -23722,6 +23740,10 @@
         "plåna ut",
         "plånade",
         "plånat"
+    ],
+    "plåstra": [
+        "plåstrade",
+        "plåstrat"
     ],
     "plåta": [
         "plåta",
@@ -24167,7 +24189,7 @@
     "pryda": [
         "pryda",
         "prydde",
-        "prytt,",
+        "prytt",
         "pryder"
     ],
     "prygla": [
@@ -24358,7 +24380,7 @@
         "påbjöd",
         "påbjudit",
         "påbjuden",
-        "påbjudna,",
+        "påbjudna",
         "påbjuder"
     ],
     "påbörja": [
@@ -24385,7 +24407,7 @@
     "påminna": [
         "påminna",
         "påminde",
-        "påmint,",
+        "påmint",
         "påminner"
     ],
     "påpeka": [
@@ -24470,7 +24492,7 @@
     "pösa": [
         "pösa",
         "pöste",
-        "pöst,",
+        "pöst",
         "pöser"
     ],
     "quizza": [
@@ -24551,6 +24573,10 @@
         "på",
         "ramlade",
         "ramlat"
+    ],
+    "ramponera": [
+        "ramponerade",
+        "ramponerat"
     ],
     "ramsa": [
         "ramsa",
@@ -24647,6 +24673,10 @@
         "raserade",
         "raserat"
     ],
+    "raska på": [
+        "raskade",
+        "raskat"
+    ],
     "raspa": [
         "raspa",
         "raspade",
@@ -24734,7 +24764,7 @@
         "reda",
         "sig",
         "redde",
-        "rett,",
+        "rett",
         "reder"
     ],
     "reda till": [
@@ -24765,7 +24795,7 @@
     "redogöra": [
         "redogöra",
         "redogjorde",
-        "redogjort,",
+        "redogjort",
         "redogör"
     ],
     "redovisa": [
@@ -24879,6 +24909,10 @@
         "reinkarnerade",
         "reinkarnerat"
     ],
+    "rejva": [
+        "rejvade",
+        "rejvat"
+    ],
     "rekapitulera": [
         "rekapitulera",
         "rekapitulerade",
@@ -24972,6 +25006,13 @@
         "rensade",
         "rensat"
     ],
+    "renskriva": [
+        "renskrev",
+        "renskrivit",
+        "renskriven",
+        "renskrivna",
+        "renskriver"
+    ],
     "rentvå": [
         "rentvå",
         "ren­tvådde",
@@ -25048,7 +25089,7 @@
     "resa": [
         "resa",
         "reste",
-        "rest,",
+        "rest",
         "reser"
     ],
     "resa sig": [
@@ -25153,6 +25194,10 @@
         "sig",
         "retade",
         "retat"
+    ],
+    "retablera": [
+        "retablerade",
+        "retablerat"
     ],
     "retardera": [
         "retardera",
@@ -25314,7 +25359,7 @@
         "rann",
         "runnit",
         "runnen",
-        "runna,",
+        "runna",
         "rinner"
     ],
     "rinna av": [
@@ -25372,7 +25417,12 @@
         "rev",
         "rivit",
         "riven",
-        "rivna,",
+        "rivna",
+        "river"
+    ],
+    "riva av": [
+        "rev",
+        "rivit",
         "river"
     ],
     "rivalisera": [
@@ -25405,7 +25455,7 @@
     "rollsätta": [
         "rollsätta",
         "rollsatte",
-        "rollsatt,",
+        "rollsatt",
         "rollsätter"
     ],
     "romantisera": [
@@ -25665,7 +25715,7 @@
         "ryka",
         "rök",
         "äv.",
-        "rykte,",
+        "rykte",
         "rykt"
     ],
     "ryka ihop": [
@@ -25693,7 +25743,7 @@
     "rymma": [
         "rymma",
         "rymde",
-        "rymt,",
+        "rymt",
         "rymmer"
     ],
     "rymma ut": [
@@ -25899,7 +25949,7 @@
         "rå",
         "för",
         "rådde",
-        "rått,",
+        "rått",
         "rår"
     ],
     "råda": [
@@ -25981,7 +26031,7 @@
     "röja": [
         "röja",
         "röjde",
-        "röjt,",
+        "röjt",
         "röjer"
     ],
     "röja av": [
@@ -26040,7 +26090,7 @@
     "röra": [
         "röra",
         "rörde",
-        "rört,",
+        "rört",
         "rör"
     ],
     "röra sig": [
@@ -26332,7 +26382,7 @@
     "sammansätta": [
         "sammansätta",
         "sammansatte",
-        "sammansatt,",
+        "sammansatt",
         "sammansätter"
     ],
     "sammanträda": [
@@ -26491,7 +26541,7 @@
     "se": [
         "se",
         "såg",
-        "sett,",
+        "sett",
         "ser"
     ],
     "se bort": [
@@ -26799,7 +26849,7 @@
     "sitta": [
         "sitta",
         "satt",
-        "suttit,",
+        "suttit",
         "sitter"
     ],
     "sitta av": [
@@ -26877,7 +26927,7 @@
         "sjönk",
         "sjunkit",
         "sjunken",
-        "sjunkna,",
+        "sjunkna",
         "sjunker"
     ],
     "självdö": [
@@ -27009,13 +27059,12 @@
     "skava": [
         "skava",
         "skavde",
-        "skavt,",
+        "skavt",
         "skaver"
     ],
     "ske": [
-        "ske",
         "skedde",
-        "skett,",
+        "skett",
         "sker"
     ],
     "skeda": [
@@ -27154,10 +27203,10 @@
         "skiljas",
         "skildes",
         "äv.",
-        "skiljdes,",
+        "skiljdes",
         "skilts",
         "äv.",
-        "skiljts,",
+        "skiljts",
         "skiljs",
         "äv.",
         "skils",
@@ -27252,7 +27301,7 @@
         "sköt",
         "skjutit",
         "skjuten",
-        "skjutna,",
+        "skjutna",
         "skjuter"
     ],
     "skjuta av": [
@@ -27299,7 +27348,6 @@
         "skjuvat"
     ],
     "skoja": [
-        "skoja",
         "skojade",
         "skojat"
     ],
@@ -27328,7 +27376,7 @@
     "skola-2": [
         "skola",
         "skulle",
-        "skolat,",
+        "skolat",
         "ska",
         "el.",
         "skall",
@@ -27404,7 +27452,7 @@
     "skrika": [
         "skrika",
         "skrek",
-        "skrikit,",
+        "skrikit",
         "skriker"
     ],
     "skrinna": [
@@ -27690,7 +27738,7 @@
     "skvätta": [
         "skvätta",
         "skvätte",
-        "skvätt,",
+        "skvätt",
         "skvätter"
     ],
     "sky": [
@@ -27775,7 +27823,7 @@
     "skälla": [
         "skälla",
         "skällde",
-        "skällt,",
+        "skällt",
         "skäller"
     ],
     "skälla ut": [
@@ -27788,8 +27836,8 @@
         "skälva",
         "skälvde",
         "äv.",
-        "skalv,",
-        "skälvt,",
+        "skalv",
+        "skälvt",
         "skälver"
     ],
     "skämma": [
@@ -27814,7 +27862,7 @@
     "skämmas": [
         "skämmas",
         "skämdes",
-        "skämts,",
+        "skämts",
         "skäms"
     ],
     "skämta": [
@@ -27960,7 +28008,7 @@
     "skönja": [
         "skönja",
         "skönjde",
-        "skönjt,",
+        "skönjt",
         "skönjer"
     ],
     "skönmåla": [
@@ -28096,13 +28144,13 @@
     "slinka": [
         "slinka",
         "slank",
-        "slunkit,",
+        "slunkit",
         "slinker"
     ],
     "slinta": [
         "slinta",
         "slant",
-        "sluntit,",
+        "sluntit",
         "slinter"
     ],
     "slipa": [
@@ -28240,7 +28288,7 @@
     "slutföra": [
         "slutföra",
         "slutförde",
-        "slutfört,",
+        "slutfört",
         "slutför"
     ],
     "slutta": [
@@ -28357,7 +28405,7 @@
         "slog",
         "slagit",
         "slagen",
-        "slagna,",
+        "slagna",
         "slår"
     ],
     "slå an": [
@@ -28573,7 +28621,7 @@
     "smaksätta": [
         "smaksätta",
         "smaksatte",
-        "smaksatt,",
+        "smaksatt",
         "smaksätter"
     ],
     "smalna": [
@@ -28599,7 +28647,7 @@
     "smeka": [
         "smeka",
         "smekte",
-        "smekt,",
+        "smekt",
         "smeker"
     ],
     "smeta": [
@@ -28653,7 +28701,7 @@
     "smita": [
         "smita",
         "smet",
-        "smitit,",
+        "smitit",
         "smiter"
     ],
     "smita åt": [
@@ -28726,7 +28774,7 @@
         "smög",
         "smugit",
         "smugen",
-        "smugna,",
+        "smugna",
         "smyger"
     ],
     "smyga in": [
@@ -28765,7 +28813,7 @@
         "smälla",
         "av",
         "smällde",
-        "smällt,",
+        "smällt",
         "smäller"
     ],
     "smälla i": [
@@ -28877,10 +28925,9 @@
     "smörja": [
         "smörja",
         "smorde",
-        "smort,"
+        "smort"
     ],
     "snabba": [
-        "snabba",
         "snabbade",
         "snabbat"
     ],
@@ -28995,7 +29042,7 @@
     "sno": [
         "sno",
         "snodde",
-        "snott,",
+        "snott",
         "snor"
     ],
     "sno ihop": [
@@ -29616,17 +29663,17 @@
         "sig",
         "spred",
         "äv.",
-        "spridde,",
+        "spridde",
         "spritt",
         "el.",
-        "spridit,",
+        "spridit",
         "sprider"
     ],
     "spridas": [
         "spridas",
         "spreds",
         "äv.",
-        "spriddes,",
+        "spriddes",
         "spritts",
         "el.",
         "spridits"
@@ -29636,7 +29683,7 @@
         "sprang",
         "sprungit",
         "sprungen",
-        "sprungna,",
+        "sprungna",
         "springer"
     ],
     "sprita": [
@@ -29679,7 +29726,7 @@
     "spräcka": [
         "spräcka",
         "spräckte",
-        "spräckt,",
+        "spräckt",
         "spräcker"
     ],
     "spränga": [
@@ -29871,7 +29918,7 @@
     "stadfästa": [
         "stadfästa",
         "stadfäste",
-        "stadfäst,",
+        "stadfäst",
         "stadfäster"
     ],
     "stadga": [
@@ -30001,7 +30048,7 @@
     "steka": [
         "steka",
         "stekte",
-        "stekt,",
+        "stekt",
         "steker"
     ],
     "steka sig": [
@@ -30115,7 +30162,7 @@
         "steg",
         "stigit",
         "stigen",
-        "stigna,",
+        "stigna",
         "stiger"
     ],
     "stillna": [
@@ -30388,7 +30435,7 @@
         "strök",
         "strukit",
         "struken",
-        "strukna,",
+        "strukna",
         "stryker"
     ],
     "stryka för": [
@@ -30440,7 +30487,7 @@
     "sträcka": [
         "sträcka",
         "sträckte",
-        "sträckt,",
+        "sträckt",
         "sträcker"
     ],
     "sträcka sig": [
@@ -30544,7 +30591,7 @@
     "styra": [
         "styra",
         "styrde",
-        "styrt,",
+        "styrt",
         "styr"
     ],
     "styra om": [
@@ -30663,7 +30710,7 @@
     "stämma": [
         "stämma",
         "stämde",
-        "stämt,",
+        "stämt",
         "stämmer"
     ],
     "stämma av": [
@@ -30708,7 +30755,7 @@
     "stänga": [
         "stänga",
         "stängde",
-        "stängt,",
+        "stängt",
         "stänger"
     ],
     "stänga av": [
@@ -30769,7 +30816,7 @@
     "stå": [
         "stå",
         "stod",
-        "stått,",
+        "stått",
         "står"
     ],
     "stå bakom": [
@@ -30952,7 +30999,7 @@
     "stöta": [
         "stöta",
         "stötte",
-        "stött,",
+        "stött",
         "stöter"
     ],
     "stöta av": [
@@ -31046,7 +31093,7 @@
         "sög",
         "sugit",
         "sugen",
-        "sugna,",
+        "sugna",
         "suger"
     ],
     "suga av": [
@@ -31092,6 +31139,10 @@
         "summera",
         "summerade",
         "summerat"
+    ],
+    "sumpa": [
+        "sumpade",
+        "sumpat"
     ],
     "supa": [
         "supa",
@@ -31228,7 +31279,7 @@
         "svek",
         "svikit",
         "sviken",
-        "svikna,",
+        "svikna",
         "sviker"
     ],
     "svikta": [
@@ -31324,7 +31375,7 @@
     "svänga": [
         "svänga",
         "svängde",
-        "svängt,",
+        "svängt",
         "svänger"
     ],
     "svänga ihop": [
@@ -31458,14 +31509,14 @@
     "sysselsätta": [
         "sysselsätta",
         "sysselsatte",
-        "sysselsatt,",
+        "sysselsatt",
         "sysselsätter"
     ],
     "sysselsätta sig": [
         "sysselsätta",
         "sig",
         "sysselsatte",
-        "sysselsatt,",
+        "sysselsatt",
         "sysselsätter"
     ],
     "syssla": [
@@ -31478,12 +31529,16 @@
         "systematiserade",
         "systematiserat"
     ],
+    "säcka": [
+        "säckade",
+        "säckat"
+    ],
     "säga": [
         "säga",
         "sade",
         "el.",
-        "sa,",
-        "sagt,",
+        "sa",
+        "sagt",
         "säger"
     ],
     "säga emot": [
@@ -31540,7 +31595,7 @@
     "sälja": [
         "sälja",
         "sålde",
-        "sålt,",
+        "sålt",
         "säljer"
     ],
     "sälla sig": [
@@ -31594,16 +31649,16 @@
         "särskilja",
         "särskilde",
         "äv.",
-        "särskiljde,",
+        "särskiljde",
         "särskilt",
         "äv.",
-        "särskiljt,",
+        "särskiljt",
         "särskiljer"
     ],
     "sätta": [
         "sätta",
         "satte",
-        "satt,",
+        "satt",
         "sätter"
     ],
     "sätta av": [
@@ -31632,7 +31687,7 @@
         "i",
         "sig",
         "satte",
-        "satt,",
+        "satt",
         "sätter"
     ],
     "sätta ifråga": [
@@ -31683,7 +31738,7 @@
         "sätta",
         "samman",
         "satte",
-        "satt,",
+        "satt",
         "sätter"
     ],
     "sätta sig": [
@@ -31704,7 +31759,7 @@
     "sätta sig in": [
         "sätta sig in",
         "satte",
-        "satt,",
+        "satt",
         "sätter"
     ],
     "sätta till": [
@@ -31769,7 +31824,7 @@
     "söka": [
         "söka",
         "sökte",
-        "sökt,",
+        "sökt",
         "söker"
     ],
     "söka av": [
@@ -31819,7 +31874,7 @@
     "sörja": [
         "sörja",
         "sörjde",
-        "sörjt,",
+        "sörjt",
         "sörjer"
     ],
     "sörpla": [
@@ -31828,18 +31883,15 @@
         "sörpla"
     ],
     "ta": [
-        "ta",
         "tog",
         "tagit",
         "tagen",
-        "tagna,",
+        "tagna",
         "tar",
-        "åld.",
-        "taga",
         "tog",
         "tagit",
         "tagen",
-        "tagna,",
+        "tagna",
         "tager"
     ],
     "ta av": [
@@ -31874,7 +31926,7 @@
         "ta",
         "fram",
         "tog",
-        "tagit,",
+        "tagit",
         "tar"
     ],
     "ta för sig": [
@@ -32369,7 +32421,7 @@
         "tilldra",
         "sig",
         "tilldrog",
-        "tilldragit,",
+        "tilldragit",
         "tilldrar",
         "äv.",
         "åld.",
@@ -32378,7 +32430,7 @@
         "tilldraga",
         "sig",
         "tilldrog",
-        "tilldragit,",
+        "tilldragit",
         "tilldrar",
         "äv.",
         "åld.",
@@ -32434,7 +32486,7 @@
     "tillföra": [
         "tillföra",
         "tillförde",
-        "tillfört,",
+        "tillfört",
         "tillför"
     ],
     "tillförsäkra": [
@@ -32452,7 +32504,7 @@
     "tillgodose": [
         "tillgodose",
         "tillgodosåg",
-        "tillgodosett,",
+        "tillgodosett",
         "tillgodoser"
     ],
     "tillgripa": [
@@ -32466,7 +32518,7 @@
     "tillgå": [
         "tillgå",
         "tillgick",
-        "tillgått,",
+        "tillgått",
         "tillgår"
     ],
     "tillhandahålla": [
@@ -32474,7 +32526,7 @@
         "tillhandahöll",
         "tillhandahållit",
         "tillhandahållen",
-        "tillhandahållna,",
+        "tillhandahållna",
         "tillhandahåller"
     ],
     "tillhöra": [
@@ -32509,17 +32561,17 @@
     ],
     "tillkännage": [
         "tillkännage",
-        "tillkännagav,",
-        "tillkännagett,",
+        "tillkännagav",
+        "tillkännagett",
         "tillkännagiven",
-        "tillkännagivna,",
+        "tillkännagivna",
         "tillkännager",
         "åld.",
         "tillkännagiva",
-        "tillkännagav,",
-        "tillkännagivit,",
+        "tillkännagav",
+        "tillkännagivit",
         "tillkännagiven",
-        "tillkännagivna,",
+        "tillkännagivna",
         "tillkännagiver"
     ],
     "tillmäta": [
@@ -32537,7 +32589,7 @@
     "tillreda": [
         "tillreda",
         "tillredde",
-        "tillrett,",
+        "tillrett",
         "tillreder"
     ],
     "tillryggalägga": [
@@ -32565,7 +32617,7 @@
     "tillråda": [
         "tillråda",
         "tillrådde",
-        "tillrått,",
+        "tillrått",
         "tillråder"
     ],
     "tillse": [
@@ -32660,24 +32712,24 @@
     "tillstå": [
         "tillstå",
         "tillstod",
-        "tillstått,",
+        "tillstått",
         "tillstår"
     ],
     "tillsätta": [
         "tillsätta",
         "tillsatte",
-        "tillsatt,",
+        "tillsatt",
         "tillsätter"
     ],
     "tillta": [
         "tillta",
         "tilltog",
-        "tilltagit,",
+        "tilltagit",
         "tilltar",
         "åld.",
         "tilltaga",
         "tilltog",
-        "tilltagit,",
+        "tilltagit",
         "tilltager"
     ],
     "tilltala": [
@@ -32761,7 +32813,7 @@
         "tillät",
         "tillåtit",
         "tillåten",
-        "tillåtna,",
+        "tillåtna",
         "tillåter"
     ],
     "tillåta sig": [
@@ -32900,7 +32952,7 @@
     "tjuta": [
         "tjuta",
         "tjöt",
-        "tjutit,",
+        "tjutit",
         "tjuter"
     ],
     "tjuvhålla": [
@@ -33039,7 +33091,7 @@
         "topphögg",
         "topphuggit",
         "topphuggen",
-        "topphuggna,",
+        "topphuggna",
         "topphugger"
     ],
     "topprida": [
@@ -33087,6 +33139,18 @@
         "torktumla",
         "torktumlade",
         "torktumlat"
+    ],
+    "torna": [
+        "tornade",
+        "tornat"
+    ],
+    "torna upp": [
+        "tornade",
+        "tornat"
+    ],
+    "torna upp sig": [
+        "tornade",
+        "tornat"
     ],
     "tornera": [
         "tornera",
@@ -33404,7 +33468,7 @@
     "tro": [
         "tro",
         "trodde",
-        "trott,",
+        "trott",
         "tror"
     ],
     "trolla": [
@@ -33488,7 +33552,7 @@
     "trycka": [
         "trycka",
         "tryckte",
-        "tryckt,",
+        "tryckt",
         "trycker"
     ],
     "trycka av": [
@@ -33580,7 +33644,7 @@
     "tränga": [
         "tränga",
         "trängde",
-        "trängt,",
+        "trängt",
         "tränger"
     ],
     "tränga igenom": [
@@ -33665,6 +33729,14 @@
         "tudela",
         "tudelade",
         "tudelat"
+    ],
+    "tuffa på": [
+        "tuffade",
+        "tuffat"
+    ],
+    "tuffa till": [
+        "tuffade",
+        "tuffat"
     ],
     "tugga": [
         "tugga",
@@ -33759,16 +33831,16 @@
         "tvinga",
         "tvingade",
         "äv.",
-        "tvang,",
+        "tvang",
         "tvingat",
         "äv.",
-        "tvungit,",
+        "tvungit",
         "tvingad",
         "el.",
-        "tvungen,",
+        "tvungen",
         "tvingade",
         "el.",
-        "tvungna,",
+        "tvungna",
         "tvingar"
     ],
     "tvinga av": [
@@ -33868,14 +33940,14 @@
     "tycka": [
         "tycka",
         "tyckte",
-        "tyckt,",
+        "tyckt",
         "tycker"
     ],
     "tycka om": [
         "tycka",
         "om",
         "tyckte",
-        "tyckt,",
+        "tyckt",
         "tycker"
     ],
     "tycka sig": [
@@ -33900,7 +33972,7 @@
     "tyda": [
         "tyda",
         "tydde",
-        "tytt,",
+        "tytt",
         "tyder"
     ],
     "tydliggöra": [
@@ -33932,7 +34004,7 @@
     "täcka": [
         "täcka",
         "täckte",
-        "täckt,",
+        "täckt",
         "täcker"
     ],
     "tälja": [
@@ -33965,7 +34037,7 @@
     "tänja": [
         "tänja",
         "tänjde",
-        "tänjt,",
+        "tänjt",
         "tänjer"
     ],
     "tänka": [
@@ -34025,13 +34097,13 @@
     "täppa": [
         "täppa",
         "täppte",
-        "täppt,",
+        "täppt",
         "täpper"
     ],
     "tära": [
         "tära",
         "tärde",
-        "tärt,",
+        "tärt",
         "tär"
     ],
     "tärna": [
@@ -34086,17 +34158,17 @@
     "tömma": [
         "tömma",
         "tömde",
-        "tömt,",
+        "tömt",
         "tömmer"
     ],
     "töras": [
         "töras",
         "tordes",
-        "torts,",
+        "torts",
         "törs",
         "tordas",
         "tordes",
-        "tordats,",
+        "tordats",
         "törs"
     ],
     "uggla": [
@@ -34106,7 +34178,7 @@
     ],
     "ugnsbaka": [
         "ugnsbaka",
-        "ugnsbakade,",
+        "ugnsbakade",
         "ugnsbakat",
         "el.",
         "ugnsbakt"
@@ -34228,7 +34300,7 @@
         "undergick",
         "undergått",
         "undergången",
-        "undergångna,",
+        "undergångna",
         "undergår"
     ],
     "underhandla": [
@@ -34338,7 +34410,7 @@
         "underströk",
         "understrukit",
         "understruken",
-        "understrukna,",
+        "understrukna",
         "understryker"
     ],
     "underställa": [
@@ -34410,7 +34482,7 @@
     "undfå": [
         "undfå",
         "undfick",
-        "undfått,",
+        "undfått",
         "undfår"
     ],
     "undgå": [
@@ -34452,7 +34524,7 @@
     "undsätta": [
         "undsätta",
         "undsatte",
-        "undsatt,",
+        "undsatt",
         "undsätter"
     ],
     "undulera": [
@@ -34473,7 +34545,7 @@
         "undvek",
         "undvikit",
         "undviken",
-        "undvikna,",
+        "undvikna",
         "undviker"
     ],
     "uniformera": [
@@ -34583,7 +34655,6 @@
         "uppenbarat"
     ],
     "uppfatta": [
-        "uppfatta",
         "uppfattade",
         "uppfattat"
     ],
@@ -34592,7 +34663,7 @@
         "uppfann",
         "uppfunnit",
         "uppfunnen",
-        "uppfunna,",
+        "uppfunna",
         "uppfinner"
     ],
     "uppfordra": [
@@ -34626,7 +34697,7 @@
     "uppföra": [
         "uppföra",
         "uppförde",
-        "uppfört,",
+        "uppfört",
         "uppför"
     ],
     "uppföra sig": [
@@ -34658,7 +34729,7 @@
     "uppgå": [
         "uppgå",
         "uppgick",
-        "uppgått,",
+        "uppgått",
         "uppgår"
     ],
     "upphandla": [
@@ -34799,7 +34870,7 @@
     ],
     "uppresa": [
         "uppreste",
-        "upprest,",
+        "upprest",
         "uppreser"
     ],
     "uppresa sig": [
@@ -34906,13 +34977,13 @@
         "uppstod",
         "uppstått",
         "uppstånden",
-        "uppståndna,",
+        "uppståndna",
         "uppstår"
     ],
     "uppsöka": [
         "uppsöka",
         "uppsökte",
-        "uppsökt,",
+        "uppsökt",
         "uppsöker"
     ],
     "uppta": [
@@ -34947,7 +35018,7 @@
     "uppträda": [
         "uppträda",
         "uppträdde",
-        "uppträtt,",
+        "uppträtt",
         "uppträder"
     ],
     "upptäcka": [
@@ -35184,7 +35255,7 @@
         "utbreda",
         "sig",
         "utbredde",
-        "utbrett,",
+        "utbrett",
         "utbreder"
     ],
     "utbringa": [
@@ -35366,7 +35437,7 @@
     "utföra": [
         "utföra",
         "utförde",
-        "utfört,",
+        "utfört",
         "utför"
     ],
     "utförsälja": [
@@ -35433,7 +35504,7 @@
     "utgöra": [
         "utgöra",
         "utgjorde",
-        "utgjort,",
+        "utgjort",
         "utgör"
     ],
     "uthärda": [
@@ -35575,7 +35646,7 @@
     "utmärka": [
         "utmärka",
         "utmärkte",
-        "utmärkt,",
+        "utmärkt",
         "utmärker"
     ],
     "utmärka sig": [
@@ -35810,7 +35881,7 @@
         "utstod",
         "utstått",
         "utstånden",
-        "utståndna,",
+        "utståndna",
         "utstår"
     ],
     "utstöta": [
@@ -35842,7 +35913,7 @@
     "utsätta": [
         "utsätta",
         "utsatte",
-        "utsatt,",
+        "utsatt",
         "utsätter"
     ],
     "utsätta sig": [
@@ -35940,7 +36011,6 @@
         "utverkat"
     ],
     "utvidga": [
-        "utvidga",
         "utvidgade",
         "utvidgat"
     ],
@@ -36120,7 +36190,7 @@
     "vanställa": [
         "vanställa",
         "vanställde",
-        "vanställt,",
+        "vanställt",
         "vanställer"
     ],
     "vantolka": [
@@ -36345,11 +36415,10 @@
     "verkställa": [
         "verkställa",
         "verkställde",
-        "verkställt,",
+        "verkställt",
         "verkställer"
     ],
     "veta": [
-        "veta",
         "visste",
         "vetat",
         "vet"
@@ -36366,7 +36435,7 @@
         "med",
         "sig",
         "visste",
-        "vetat,",
+        "vetat",
         "vet"
     ],
     "veta om": [
@@ -36380,7 +36449,7 @@
         "veta",
         "sig",
         "visste",
-        "vetat,",
+        "vetat",
         "vet"
     ],
     "veta till sig": [
@@ -36441,7 +36510,7 @@
     "vidgå": [
         "vidgå",
         "vidgick",
-        "vidgått,",
+        "vidgått",
         "vidgår"
     ],
     "vidhäfta": [
@@ -36565,10 +36634,10 @@
     "vika sig": [
         "vika",
         "sig",
-        "vek,",
+        "vek",
         "vikit",
         "el.",
-        "vikt,",
+        "vikt",
         "viker"
     ],
     "vika upp": [
@@ -36657,7 +36726,7 @@
     "vilseleda": [
         "vilseleda",
         "vilseledde",
-        "vilselett,",
+        "vilselett",
         "vilseleder"
     ],
     "vimla": [
@@ -36734,7 +36803,7 @@
         "vann",
         "vunnit",
         "vunnen",
-        "vunna,",
+        "vunna",
         "vinner"
     ],
     "vinscha": [
@@ -36758,7 +36827,6 @@
         "vippat"
     ],
     "vira": [
-        "vira",
         "virade",
         "virat"
     ],
@@ -36983,7 +37051,7 @@
     "väga": [
         "väga",
         "vägde",
-        "vägt,",
+        "vägt",
         "väger"
     ],
     "väga ned": [
@@ -37024,7 +37092,7 @@
     "väja": [
         "väja",
         "väjde",
-        "väjt,",
+        "väjt",
         "väjer"
     ],
     "välja": [
@@ -37060,7 +37128,7 @@
     "välla": [
         "välla",
         "vällde",
-        "vällt,",
+        "vällt",
         "väller"
     ],
     "välsigna": [
@@ -37136,7 +37204,7 @@
     "vänja": [
         "vänja",
         "vande",
-        "vant,",
+        "vant",
         "vänjer"
     ],
     "vänja av": [
@@ -37401,10 +37469,10 @@
     "växa upp": [
         "växa",
         "upp",
-        "växte,",
+        "växte",
         "vuxit",
         "el.",
-        "växt,",
+        "växt",
         "växer"
     ],
     "växa ur": [
@@ -37510,8 +37578,7 @@
     ],
     "wallraffa": [
         "wallraffade",
-        "wallraffat",
-        "wallraffa"
+        "wallraffat"
     ],
     "yla": [
         "yla",
@@ -37612,7 +37679,7 @@
     "äga": [
         "äga",
         "ägde",
-        "ägt,",
+        "ägt",
         "äger"
     ],
     "ägna": [
@@ -37639,7 +37706,6 @@
         "älskat"
     ],
     "älta": [
-        "älta",
         "ältade",
         "ältat"
     ],
@@ -37750,7 +37816,7 @@
         "åt",
         "ätit",
         "äten",
-        "ätna,",
+        "ätna",
         "äter"
     ],
     "äta upp": [
@@ -37833,7 +37899,7 @@
     "åka": [
         "åka",
         "åkte",
-        "åkt,",
+        "åkt",
         "åker"
     ],
     "åka dit": [
@@ -37997,7 +38063,7 @@
         "åstadkom",
         "åstadkommit",
         "åstadkommen",
-        "åstadkomna,",
+        "åstadkomna",
         "åstadkommer"
     ],
     "åstunda": [
@@ -38014,13 +38080,13 @@
         "åta",
         "sig",
         "åtog",
-        "åtagit,",
+        "åtagit",
         "åtar",
         "åld.",
         "åtaga",
         "sig",
         "åtog",
-        "åtagit,",
+        "åtagit",
         "åtager"
     ],
     "åtala": [
@@ -38151,7 +38217,7 @@
         "återgick",
         "återgått",
         "återgången",
-        "återgångna,",
+        "återgångna",
         "återgår"
     ],
     "återhämta": [
@@ -38193,7 +38259,7 @@
         "återknöt",
         "återknutit",
         "återknuten",
-        "återknutna,",
+        "återknutna",
         "återknyter"
     ],
     "återkomma": [
@@ -38262,14 +38328,14 @@
         "återtog",
         "återtagit",
         "återtagen",
-        "återtagna,",
+        "återtagna",
         "återtar",
         "åld.",
         "återtaga",
         "återtog",
         "återtagit",
         "återtagen",
-        "återtagna,",
+        "återtagna",
         "återtager"
     ],
     "återträffa": [
@@ -38342,7 +38408,7 @@
     "återvända": [
         "återvända",
         "återvände",
-        "återvänt,",
+        "återvänt",
         "återvänder"
     ],
     "åtfölja": [
@@ -38393,7 +38459,7 @@
     "åtrå": [
         "åtrå",
         "åtrådde",
-        "åtrått,",
+        "åtrått",
         "åtrår"
     ],
     "åtskilja": [
@@ -38688,7 +38754,7 @@
         "överföll",
         "överfallit",
         "överfallen",
-        "överfallna,",
+        "överfallna",
         "överfaller"
     ],
     "överflygla": [
@@ -38714,17 +38780,17 @@
     ],
     "överge": [
         "överge",
-        "övergav,",
-        "övergett,",
+        "övergav",
+        "övergett",
         "övergiven",
-        "övergivna,",
+        "övergivna",
         "överger",
         "åld.",
         "övergiva",
-        "övergav,",
-        "övergivit,",
+        "övergav",
+        "övergivit",
         "övergiven",
-        "övergivna,",
+        "övergivna",
         "övergiver"
     ],
     "överglänsa": [
@@ -38753,7 +38819,7 @@
     "överhölja": [
         "överhölja",
         "överhöljde",
-        "överhöljt,",
+        "överhöljt",
         "överhöljer"
     ],
     "överhöra": [
@@ -38862,7 +38928,7 @@
     "överräcka": [
         "överräcka",
         "överräckte",
-        "överräckt,",
+        "överräckt",
         "överräcker"
     ],
     "överrösta": [
@@ -38941,7 +39007,7 @@
     "översända": [
         "översända",
         "översände",
-        "översänt,",
+        "översänt",
         "översänder"
     ],
     "översätta": [
@@ -38991,7 +39057,7 @@
     "överträda": [
         "överträda",
         "överträdde",
-        "överträtt,",
+        "överträtt",
         "överträder"
     ],
     "överträffa": [
@@ -39039,7 +39105,7 @@
     "överväga": [
         "överväga",
         "övervägde",
-        "övervägt,",
+        "övervägt",
         "överväger"
     ],
     "överväldiga": [
