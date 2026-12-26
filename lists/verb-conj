@@ -3574,9 +3574,9 @@
         "betalade",
         "betalat"
     ],
-    "betalt kvitteras/kvitterat": [
+    "betalt kvitteras\/kvitterat": [
         "betalt",
-        "kvitteras/kvitterat",
+        "kvitteras\/kvitterat",
         "~de",
         "~t"
     ],
@@ -6733,6 +6733,10 @@
         "dreja",
         "drejade",
         "drejat"
+    ],
+    "dressa": [
+        "dressat",
+        "dressade"
     ],
     "dressera": [
         "dressera",
@@ -16862,6 +16866,10 @@
         "klaffade",
         "klaffat"
     ],
+    "klafsa": [
+        "klafsade",
+        "klafsat"
+    ],
     "klaga": [
         "klaga",
         "klagade",
@@ -17306,7 +17314,7 @@
         "ner",
         "knackade",
         "knackat",
-        "</i>eller",
+        "<\/i>eller",
         "<i>knacka",
         "ned",
         "knackade",
@@ -21576,6 +21584,10 @@
         "mulade",
         "mulat"
     ],
+    "mulla": [
+        "mullat",
+        "mullade"
+    ],
     "mullra": [
         "mullra",
         "mullrade",
@@ -21666,7 +21678,9 @@
         "myglat"
     ],
     "mylla": [
-        "mylla"
+        "mylla",
+        "myllat",
+        "myllade"
     ],
     "myllra": [
         "myllra",
@@ -23992,7 +24006,7 @@
         "ner",
         "prioriterade",
         "prioriterat",
-        "</i>eller",
+        "<\/i>eller",
         "<i>prioritera",
         "ned",
         "prioriterade",
@@ -26459,6 +26473,10 @@
         "sandblästrade",
         "sandblästrat"
     ],
+    "sanera": [
+        "sanerade",
+        "sanerat"
+    ],
     "sanktionera": [
         "sanktionera",
         "sanktionerade",
@@ -28054,6 +28072,10 @@
         "sladdra",
         "sladdrade",
         "sladdrat"
+    ],
+    "slafsa": [
+        "slafsade",
+        "slafsat"
     ],
     "slaka": [
         "slaka",
@@ -33063,6 +33085,10 @@
         "toppade",
         "toppat"
     ],
+    "toppdressa": [
+        "toppdressat",
+        "toppdressade"
+    ],
     "topphugga": [
         "topphugga",
         "topphögg",
@@ -33695,6 +33721,10 @@
     "trötta ut": [
         "trötta ut",
         "tröttade",
+        "tröttat"
+    ],
+    "tröttas": [
+        "tröttades",
         "tröttat"
     ],
     "tröttna": [
@@ -36201,8 +36231,7 @@
         "varit",
         "är",
         "vare",
-        "vore",
-        "vara"
+        "vore"
     ],
     "vara med": [
         "var",
@@ -36224,8 +36253,7 @@
     ],
     "vara-2": [
         "varade",
-        "varat",
-        "vara-2"
+        "varat"
     ],
     "varas": [
         "varades",
@@ -39119,13 +39147,5 @@
         "övningskörde",
         "övningskört",
         "övningskör"
-    ],
-    "sanera": [
-        "sanerade",
-        "sanerat"
-    ],
-    "tröttas": [
-        "tröttades",
-        "tröttat"
     ]
 }

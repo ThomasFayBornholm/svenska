@@ -3106,6 +3106,10 @@
         "bördigt",
         "bördiga"
     ],
+    "camp": [
+        "campt",
+        "campa"
+    ],
     "celeber": [
         "celeber",
         "celebert",
@@ -3258,6 +3262,10 @@
         "dagvill",
         "undviks",
         "dagvilla"
+    ],
+    "dammig": [
+        "dammigt",
+        "dammiga"
     ],
     "dansant": [
         "dansant",
@@ -4308,6 +4316,10 @@
         "eminent",
         "eminent",
         "eminenta"
+    ],
+    "emotionell": [
+        "emotionellt",
+        "emotionella"
     ],
     "emotiv": [
         "emotiv",
@@ -7862,7 +7874,7 @@
     "gulddoublé": [
         "gulddoublé",
         "gulddoublén",
-        "</i>även",
+        "<\/i>även",
         "<i>gulddubblé",
         "gulddubblén"
     ],
@@ -9527,6 +9539,10 @@
         "indiskret",
         "indiskreta"
     ],
+    "individualistisk": [
+        "individualistiskt",
+        "individualistiska"
+    ],
     "individuell": [
         "individuell",
         "individuellt",
@@ -10350,7 +10366,7 @@
     ],
     "jämbredd": [
         "jämbredd",
-        "</i>även",
+        "<\/i>även",
         "<i>jämnbredd"
     ],
     "jämbördig": [
@@ -18014,6 +18030,14 @@
         "petigt",
         "petiga"
     ],
+    "piddig": [
+        "piddiga",
+        "piddigt"
+    ],
+    "piffig": [
+        "piffiga",
+        "piffigt"
+    ],
     "pigg": [
         "pigg",
         "piggt",
@@ -21583,6 +21607,10 @@
         "snirkligt",
         "snirkliga"
     ],
+    "snitsig": [
+        "snitsiga",
+        "snitsigt"
+    ],
     "snobbig": [
         "snobbig",
         "snobbigt",
@@ -21602,6 +21630,10 @@
         "snudig",
         "snudigt",
         "snudiga"
+    ],
+    "snurrig": [
+        "snurrigt",
+        "snurriga"
     ],
     "snusförnuftig": [
         "snusförnuftig",
@@ -23915,6 +23947,10 @@
         "trött",
         "trötta"
     ],
+    "tröttkörd": [
+        "tröttkört",
+        "tröttkörda"
+    ],
     "tröttsam": [
         "tröttsam",
         "tröttsamt",
@@ -26039,6 +26075,10 @@
         "virilt",
         "virila"
     ],
+    "virrig": [
+        "virrigt",
+        "virriga"
+    ],
     "virtuell": [
         "virtuell",
         "virtuellt",
@@ -27597,25 +27637,5 @@
         "övrig",
         "övrigt",
         "övriga"
-    ],
-    "snitsig": [
-        "snitsiga",
-        "snitsigt"
-    ],
-    "piddig": [
-        "piddiga",
-        "piddigt"
-    ],
-    "piffig": [
-        "piffiga",
-        "piffigt"
-    ],
-    "tröttkörd": [
-        "tröttkört",
-        "tröttkörda"
-    ],
-    "dammig": [
-        "dammigt",
-        "dammiga"
     ]
 }
