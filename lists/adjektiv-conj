@@ -7862,7 +7862,7 @@
     "gulddoublé": [
         "gulddoublé",
         "gulddoublén",
-        "<\/i>även",
+        "</i>även",
         "<i>gulddubblé",
         "gulddubblén"
     ],
@@ -10350,7 +10350,7 @@
     ],
     "jämbredd": [
         "jämbredd",
-        "<\/i>även",
+        "</i>även",
         "<i>jämnbredd"
     ],
     "jämbördig": [
@@ -27597,5 +27597,21 @@
         "övrig",
         "övrigt",
         "övriga"
+    ],
+    "snitsig": [
+        "snitsiga",
+        "snitsigt"
+    ],
+    "piddig": [
+        "piddiga",
+        "piddigt"
+    ],
+    "piffig": [
+        "piffiga",
+        "piffigt"
+    ],
+    "tröttkörd": [
+        "tröttkört",
+        "tröttkörda"
     ]
 }

@@ -2701,11 +2701,8 @@
         "begapat"
     ],
     "bege sig": [
-        "bege",
-        "sig",
         "begav",
         "begett",
-        "el.",
         "begivit",
         "beger"
     ],
@@ -3577,9 +3574,9 @@
         "betalade",
         "betalat"
     ],
-    "betalt kvitteras\/kvitterat": [
+    "betalt kvitteras/kvitterat": [
         "betalt",
-        "kvitteras\/kvitterat",
+        "kvitteras/kvitterat",
         "~de",
         "~t"
     ],
@@ -7092,8 +7089,6 @@
         "dyker"
     ],
     "dyka upp": [
-        "dyka",
-        "upp",
         "dök",
         "dykt",
         "dyker"
@@ -7104,14 +7099,10 @@
         "dyrkat"
     ],
     "dyrka upp": [
-        "dyrka",
-        "upp",
         "dyrkade",
         "dyrkat"
     ],
     "dystra till": [
-        "dystra",
-        "till",
         "dystrade",
         "dystrat"
     ],
@@ -17315,7 +17306,7 @@
         "ner",
         "knackade",
         "knackat",
-        "<\/i>eller",
+        "</i>eller",
         "<i>knacka",
         "ned",
         "knackade",
@@ -24001,7 +23992,7 @@
         "ner",
         "prioriterade",
         "prioriterat",
-        "<\/i>eller",
+        "</i>eller",
         "<i>prioritera",
         "ned",
         "prioriterade",
@@ -32106,8 +32097,6 @@
         "tar"
     ],
     "ta över": [
-        "ta",
-        "över",
         "tog",
         "tagit",
         "tar"
@@ -32869,42 +32858,30 @@
         "tittat"
     ],
     "titta efter": [
-        "titta",
-        "efter",
         "tittade",
         "tittat"
     ],
     "titta fram": [
-        "titta",
-        "fram",
         "tittade",
         "tittat"
     ],
     "titta in": [
-        "titta in",
         "tittade",
         "tittat"
     ],
     "titta till": [
-        "titta",
-        "till",
         "tittade",
         "tittat"
     ],
     "titta upp": [
-        "titta",
-        "upp",
         "tittade",
         "tittat"
     ],
     "titta ut": [
-        "titta ut",
         "tittade",
         "tittat"
     ],
     "titta över": [
-        "titta",
-        "över",
         "tittade",
         "tittat"
     ],
@@ -39142,5 +39119,13 @@
         "övningskörde",
         "övningskört",
         "övningskör"
+    ],
+    "sanera": [
+        "sanerade",
+        "sanerat"
+    ],
+    "tröttas": [
+        "tröttades",
+        "tröttat"
     ]
 }
