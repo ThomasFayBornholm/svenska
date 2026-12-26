@@ -77,8 +77,24 @@ def: e.g. person som (yrkesmässigt) ägnar sig åt akrobatik JFR balanskonstnä
 meta: akrobaten akrobater
 '''
 out = list()
+
 # ORDKLASS: </span><span data-v-93e4013d="" class="">substantiv</span>
 re_word_class = r"ORDKLASS: </span><span.*?>(.*?)</span>"
+re_root = r'.*<h2.*?</span> (.*?)</h2>'
+res = re.match(re_root,html)
+if res == None or res.group(1) != word:
+
+    tmp = dict()
+    tmp["class"] = "?"
+    tmp["options"] = []
+    tmp["defs"] = []
+    out.append(tmp)
+    sys.stdout.write(
+    json.dumps(out, ensure_ascii=False)
+    )
+    sys.stdout.flush()
+    exit()
+
 tmp_classes = re.findall(re_word_class,html)
 for el in tmp_classes:
     tmp = dict() 
@@ -89,7 +105,7 @@ word_classes.pop() # Remove trailing text
 
 ind = 0
 for el in word_classes:
-    re_meta = r'<span class="i">(.*?)</span>'
+    re_meta = r'<span class="i.*?">(.*?)</span>'
     meta_el = re.findall(re_meta,el)
     out[ind]["options"] = (meta_el)
     ind += 1

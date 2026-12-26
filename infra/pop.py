@@ -19,7 +19,7 @@ while True:
     elif word_class == "v":
         src_file = "verb-conj"
     elif word_class == "p":
-        src_file = "preposition-conj"
+        src_file = "pronomen-conj"
 
     with open(src_dir + src_file,"r") as fh:
         opt_dict = json.load(fh)
