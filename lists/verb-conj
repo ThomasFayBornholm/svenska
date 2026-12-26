@@ -3578,9 +3578,9 @@
         "betalade",
         "betalat"
     ],
-    "betalt kvitteras\/kvitterat": [
+    "betalt kvitteras/kvitterat": [
         "betalt",
-        "kvitteras\/kvitterat",
+        "kvitteras/kvitterat",
         "~de",
         "~t"
     ],
@@ -4091,23 +4091,16 @@
         "bliver"
     ],
     "bli av": [
-        "bli",
-        "av",
         "blev",
         "blivit",
         "blir"
     ],
     "bli till": [
-        "bli",
-        "till",
         "blev",
         "blivit",
         "blir"
     ],
     "bli till sig": [
-        "bli",
-        "till",
-        "sig",
         "blev",
         "blivit",
         "blir"
@@ -17316,7 +17309,7 @@
         "ner",
         "knackade",
         "knackat",
-        "<\/i>eller",
+        "</i>eller",
         "<i>knacka",
         "ned",
         "knackade",
@@ -24012,7 +24005,7 @@
         "ner",
         "prioriterade",
         "prioriterat",
-        "<\/i>eller",
+        "</i>eller",
         "<i>prioritera",
         "ned",
         "prioriterade",
@@ -39162,5 +39155,12 @@
         "övningskörde",
         "övningskört",
         "övningskör"
+    ],
+    "vätskas": [
+        "vätskat",
+        "vätskades"
+    ],
+    "värskas": [
+        "vätskats"
     ]
 }

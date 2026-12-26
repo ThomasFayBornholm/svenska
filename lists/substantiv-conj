@@ -6362,7 +6362,7 @@
     "bechamelsås": [
         "bechamelsås",
         "bechamelsåsen",
-        "</i>eller",
+        "<\/i>eller",
         "<i>béchamelsås",
         "béchamelsåsen"
     ],
@@ -7362,9 +7362,8 @@
         "bergen"
     ],
     "berg-och-dalbana": [
-        "berg-och-dalbana",
-        "berg-och-dalbanan",
-        "berg-och-dalbanor"
+        "berg‑och‑dalbanan",
+        "berg‑och‑dalbanor"
     ],
     "bergakung": [
         "bergakung",
@@ -10318,6 +10317,11 @@
         "borrsväng",
         "borrsvängen",
         "borrsvängar"
+    ],
+    "borst": [
+        "borstet",
+        "borsten",
+        "borst"
     ],
     "borstbindare": [
         "borstbindare",
@@ -19515,6 +19519,11 @@
         "fenolen",
         "fenoler"
     ],
+    "fenomen": [
+        "fenomenet",
+        "fenomen",
+        "fenomenen"
+    ],
     "fenotyp": [
         "fenotyp",
         "fenotypen",
@@ -22720,6 +22729,11 @@
         "fällstolen",
         "fällstolar"
     ],
+    "fält": [
+        "fältet",
+        "fält",
+        "fälten"
+    ],
     "fältarbetare": [
         "fältarbetare",
         "~n",
@@ -22829,6 +22843,11 @@
         "färd",
         "färden",
         "färder"
+    ],
+    "färdbevis": [
+        "färdbeviset",
+        "färdbevis",
+        "färdbevisen"
     ],
     "färdighet": [
         "färdighet",
@@ -29544,7 +29563,7 @@
         "hashtagen",
         "hashtags",
         "hashtagar",
-        "</i>eller",
+        "<\/i>eller",
         "<i>hashtagg",
         "hashtaggen",
         "hashtags",
@@ -30830,6 +30849,11 @@
         "hovdesserten",
         "hovdesserter"
     ],
+    "hovdjur": [
+        "hovdjuret",
+        "hovdjur",
+        "hovdjuren"
+    ],
     "hovleverantör": [
         "hovleverantör",
         "hovleverantören",
@@ -30938,6 +30962,11 @@
     "humor": [
         "humor",
         "humorn"
+    ],
+    "humör": [
+        "humöret",
+        "humör",
+        "humören"
     ],
     "hund": [
         "hund",
@@ -34730,6 +34759,11 @@
         "intäkten",
         "intäkter"
     ],
+    "intåg": [
+        "intåget",
+        "intåg",
+        "intågen"
+    ],
     "inuit": [
         "inuit",
         "inuiten",
@@ -37018,6 +37052,10 @@
         "karbinhake",
         "karbinhaken",
         "karbinhakar"
+    ],
+    "karbolsyra": [
+        "karbolsyran",
+        "karbolsyror"
     ],
     "karbunkel": [
         "karbunkel",
@@ -43108,6 +43146,10 @@
         "kölsträckning",
         "kölsträckningen"
     ],
+    "kön": [
+        "könet",
+        "könen"
+    ],
     "könsakt": [
         "könsakt",
         "könsakten",
@@ -43898,6 +43940,9 @@
         "latex",
         "latexen",
         "latexet"
+    ],
+    "latin": [
+        "latinet"
     ],
     "latinamerikan": [
         "latinamerikan",
@@ -46683,6 +46728,9 @@
         "låten",
         "låtar"
     ],
+    "lödder": [
+        "löddret"
+    ],
     "löddra": [
         "löddra",
         "löddran",
@@ -47364,6 +47412,9 @@
         "mandolin",
         "mandolinen",
         "mandoliner"
+    ],
+    "mandom": [
+        "mandomen"
     ],
     "manege": [
         "manege",
@@ -54882,6 +54933,10 @@
         "otillfredsställelse",
         "otillfredsställelsen"
     ],
+    "otjänst": [
+        "otjänsten",
+        "otjänster"
+    ],
     "oväsen": [
         "oväsendet"
     ],
@@ -54961,6 +55016,10 @@
         "parkasen",
         "parkasar"
     ],
+    "parkett": [
+        "parketten",
+        "parketter"
+    ],
     "parlör": [
         "parlören",
         "parlörer",
@@ -54975,6 +55034,10 @@
         "parten",
         "parter"
     ],
+    "parti": [
+        "partiet",
+        "partier"
+    ],
     "partikel": [
         "partikeln",
         "partiklar"
@@ -54986,6 +55049,7 @@
     ],
     "pass": [
         "passet",
+        "pass",
         "passen"
     ],
     "passage": [
@@ -60857,6 +60921,11 @@
         "samvetskonflikten",
         "samvetskonflikter"
     ],
+    "samvetskval": [
+        "samvetskvalet",
+        "samvetskval",
+        "samvetskvalen"
+    ],
     "samvetsnöd": [
         "samvetsnöd",
         "samvetsnöden"
@@ -62610,6 +62679,9 @@
         "sinnebild",
         "sinnebilden",
         "sinnebilder"
+    ],
+    "sinnelag": [
+        "sinnelaget"
     ],
     "sinnesanalogi": [
         "sinnesanalogi",
@@ -67971,7 +68043,7 @@
         "springschas",
         "springschasen",
         "springschasar",
-        "</i>eller",
+        "<\/i>eller",
         "<i>springsjas",
         "springsjasen",
         "springsjasar"
@@ -76849,6 +76921,11 @@
         "täljkniven",
         "täljknivar"
     ],
+    "tält": [
+        "tältet",
+        "tält",
+        "tälten"
+    ],
     "tältare": [
         "tältare",
         "tältaren",
@@ -82883,6 +82960,9 @@
         "väta",
         "vätan"
     ],
+    "väte": [
+        "vätet"
+    ],
     "vätejon": [
         "vätejon",
         "vätejonen",
@@ -84503,7 +84583,7 @@
     "äppelsyra": [
         "äppelsyra",
         "äppelsyran",
-        "</i>även",
+        "<\/i>även",
         "<i>äpplesyra",
         "äpplesyran"
     ],
@@ -86949,9 +87029,5 @@
         "övärld",
         "övärlden",
         "övärldar"
-    ],
-    "kön": [
-        "könet",
-        "könen"
     ]
 }
