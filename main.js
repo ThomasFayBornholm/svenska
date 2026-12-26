@@ -343,7 +343,6 @@ function addLinks(refClass,def) {
 	return def;
 }
 
-
 function defFromAll(word) {
 	if (DEBUG) console.log("defFromAll(" + word + ")");
 	return new Promise((resolve) => {	
@@ -641,7 +640,7 @@ async function seekWord(word, link = false, lastEnum = false) {
 		if ("options" in tmp) {
 			displayMeta(options);
 		} else {
-			console.log(CLASS);
+			console.error("No options found for word: " + word);
 		}
 	} else {
 		$('#iInput').attr("placeholder","No match for '" + word + "'");
@@ -2374,13 +2373,10 @@ function get_conj_inc() {
 	let inc = 0;
 	if (CLASS === "verb") {
 		// Find from GLOBAL.cur_matches
-		key_arr = Object.keys(GLOBAL.matches);
-		for(const k of key_list) {
-			console.log(k)
+		key_arr = Object.keys(GLOBAL.cur_matches);
+		for(const k of key_arr) {
 			if (k.indexOf("verb_") === 0)  {
 				key = k;
-				console.log(k)
-				console.log("vvv")
 				break;
 			}
 		}
