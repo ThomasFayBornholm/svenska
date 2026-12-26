@@ -86139,5 +86139,112 @@
     "ansikte": [
         "ansiktet",
         "ansikten"
+    ],
+    "anlete": [
+        "anletet",
+        "anleten"
+    ],
+    "vapen": [
+        "vapnet",
+        "vapnen"
+    ],
+    "skott": [
+        "skottet",
+        "skotten"
+    ],
+    "öde": [
+        "ödet",
+        "öden"
+    ],
+    "panik": [
+        "paniken"
+    ],
+    "godis": [
+        "godiset"
+    ],
+    "popcorn": [
+        "popcornet",
+        "popcornen"
+    ],
+    "förhör": [
+        "förhöret",
+        "förhören"
+    ],
+    "hägn": [
+        "hägnet",
+        "hägnen"
+    ],
+    "moderliv": [
+        "moderlivet",
+        "moderliven"
+    ],
+    "hat": [
+        "hatet"
+    ],
+    "pass": [
+        "passet",
+        "passen"
+    ],
+    "protokoll": [
+        "protokollet",
+        "protokollen"
+    ],
+    "tillmötesgående": [
+        "tillmötesgåendet"
+    ],
+    "plånbok": [
+        "plånboken",
+        "plånböcker"
+    ],
+    "portmonnä": [
+        "portmonnän",
+        "portmonnäer"
+    ],
+    "galler": [
+        "gallret",
+        "gallren"
+    ],
+    "nät": [
+        "nätet",
+        "näten"
+    ],
+    "kort": [
+        "kortet",
+        "korten"
+    ],
+    "uppsåt": [
+        "uppsåtet",
+        "uppsåten"
+    ],
+    "ändamål": [
+        "ändamålet",
+        "ändamålen"
+    ],
+    "grannland": [
+        "grannlandet",
+        "grannländer"
+    ],
+    "naboland": [
+        "nabolandet",
+        "naboländer"
+    ],
+    "påbud": [
+        "påbudet",
+        "påbuden"
+    ],
+    "dekret": [
+        "dekretet",
+        "dekreten"
+    ],
+    "envälde": [
+        "enväldet"
+    ],
+    "pjäxa": [
+        "pjäxan",
+        "pjäxor"
+    ],
+    "minne": [
+        "minnet",
+        "minnen"
     ]
 }
