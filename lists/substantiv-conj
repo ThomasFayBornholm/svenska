@@ -5737,6 +5737,11 @@
         "bananflugan",
         "bananflugor"
     ],
+    "bananskal": [
+        "bananskalet",
+        "bananskal",
+        "bananskalen"
+    ],
     "bananstock": [
         "bananstock",
         "bananstocken",
@@ -11942,6 +11947,10 @@
         "byggare",
         "byggarna"
     ],
+    "bygge": [
+        "bygget",
+        "byggen"
+    ],
     "byggkloss": [
         "byggkloss",
         "byggklossen",
@@ -14993,6 +15002,11 @@
         "diskmaskin",
         "diskmaskinen",
         "diskmaskiner"
+    ],
+    "diskmedel": [
+        "diskmedlet",
+        "diskmedel",
+        "diskmedlen"
     ],
     "diskofil": [
         "diskofil",
@@ -27583,6 +27597,9 @@
         "grundvalen",
         "grundvalar"
     ],
+    "grundvatten": [
+        "grundvattnet"
+    ],
     "grundämne": [
         "grundämnet",
         "grundämnen"
@@ -28764,6 +28781,11 @@
         "hakebössa",
         "hakebössan",
         "hakebössor"
+    ],
+    "hakkors": [
+        "hakkorset",
+        "hakkors",
+        "hakkorsen"
     ],
     "hakparentes": [
         "hakparentes",
@@ -33975,6 +33997,10 @@
         "innerstaden",
         "innerstan",
         "innerstäder"
+    ],
+    "innervägg": [
+        "innerväggen",
+        "innerväggar"
     ],
     "innetermometer": [
         "innetermometer",
@@ -48464,6 +48490,10 @@
         "mellanstadielärare",
         "mellanstadielärarna"
     ],
+    "mellanstadium": [
+        "mellanstadiet",
+        "mellanstadier"
+    ],
     "mellantid": [
         "mellantid",
         "mellantiden",
@@ -51188,6 +51218,11 @@
         "måttstocken",
         "måttstockar"
     ],
+    "måttsystem": [
+        "måttsystemet",
+        "måttsystem",
+        "måttsystemen"
+    ],
     "möbel": [
         "möbel",
         "möbeln",
@@ -52695,6 +52730,10 @@
         "nybyggare",
         "nybyggarna"
     ],
+    "nybygge": [
+        "nybygget",
+        "nybyggen"
+    ],
     "nybyggnad": [
         "nybyggnad",
         "nybyggnaden",
@@ -53379,6 +53418,11 @@
         "nötkärna",
         "nötkärnan",
         "nötkärnor"
+    ],
+    "nötskal": [
+        "nötskalet",
+        "nötskal",
+        "nötskalen"
     ],
     "nötskrika": [
         "nötskrika",
@@ -54841,6 +54885,10 @@
     "oväsen": [
         "oväsendet"
     ],
+    "oxe": [
+        "oxen",
+        "oxar"
+    ],
     "p": [
         "p:et",
         "p:n",
@@ -54917,6 +54965,11 @@
         "parlören",
         "parlörer",
         "parlör"
+    ],
+    "parser": [
+        "parsern",
+        "parsrar",
+        "parsers"
     ],
     "part": [
         "parten",
@@ -56598,6 +56651,9 @@
         "rabbin",
         "rabbier"
     ],
+    "rabbin": [
+        "rabbinen"
+    ],
     "rabulism": [
         "rabulism",
         "rabulismen"
@@ -56810,6 +56866,10 @@
         "rakning",
         "rakningen",
         "rakningar"
+    ],
+    "rakspegel": [
+        "rakspegeln",
+        "rakspeglar"
     ],
     "raksträcka": [
         "raksträcka",
@@ -68980,6 +69040,10 @@
         "stimulansen",
         "stimulanser"
     ],
+    "stimulus": [
+        "stimuli",
+        "stimulus"
+    ],
     "stinkpadda": [
         "stinkpadda",
         "stinkpaddan",
@@ -70013,7 +70077,6 @@
         "stussar"
     ],
     "stut": [
-        "stut",
         "stuten",
         "stutar"
     ],
@@ -76743,6 +76806,10 @@
         "täckdikning",
         "täckdikningen"
     ],
+    "täcke": [
+        "täcket",
+        "täcken"
+    ],
     "täckelse": [
         "täckelse",
         "täckelset",
@@ -80435,6 +80502,11 @@
         "varslen",
         "varsel"
     ],
+    "varuhus": [
+        "varuhuset",
+        "varuhus",
+        "varuhusen"
+    ],
     "varulv": [
         "varulv",
         "varulven",
@@ -83661,6 +83733,9 @@
         "yttringen",
         "yttringar"
     ],
+    "ytvatten": [
+        "ytvattnet"
+    ],
     "ytvidd": [
         "ytvidd",
         "ytvidden",
@@ -83887,6 +83962,11 @@
     "äggröra": [
         "äggröra",
         "äggröran"
+    ],
+    "äggskal": [
+        "äggskalet",
+        "äggskal",
+        "äggskalen"
     ],
     "äggskärare": [
         "äggskärare",
@@ -86870,7 +86950,8 @@
         "övärlden",
         "övärldar"
     ],
-    "rabbin": [
-        "rabbinen"
+    "kön": [
+        "könet",
+        "könen"
     ]
 }
