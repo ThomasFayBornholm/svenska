@@ -1010,6 +1010,10 @@
         "asfalterade",
         "asfalterat"
     ],
+    "asgarva": [
+        "asgarvade",
+        "asgarvat"
+    ],
     "aska": [
         "aska",
         "askade",
@@ -6769,8 +6773,6 @@
         "dricker"
     ],
     "dricka ur": [
-        "dricka",
-        "ur",
         "drack",
         "druckit",
         "dricker"
@@ -18467,6 +18469,10 @@
         "krokade",
         "krokat"
     ],
+    "kromgarva": [
+        "kromgarvade",
+        "kromgarvat"
+    ],
     "kroppsarbeta": [
         "kroppsarbeta",
         "kroppsarbetade",
@@ -24988,6 +24994,10 @@
         "renovera",
         "renoverade",
         "renoverat"
+    ],
+    "renraka": [
+        "renrakade",
+        "renrakat"
     ],
     "rensa": [
         "rensa",

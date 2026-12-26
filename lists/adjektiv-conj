@@ -5007,6 +5007,10 @@
         "fattigt",
         "fattiga"
     ],
+    "febrig": [
+        "febrigt",
+        "febriga"
+    ],
     "febril": [
         "febril",
         "febrilt",
@@ -12892,6 +12896,10 @@
         "läskigt",
         "läskiga"
     ],
+    "läslig": [
+        "läsligt",
+        "läsliga"
+    ],
     "läsvärd": [
         "läsvärd",
         "läsvärt",
@@ -19835,7 +19843,6 @@
     ],
     "salt": [
         "salt",
-        "salt",
         "salta"
     ],
     "saltstänkt": [
@@ -21298,6 +21305,10 @@
         "slutlig",
         "slutligt",
         "slutliga"
+    ],
+    "slutsåld": [
+        "slutsålt",
+        "slutsålda"
     ],
     "släkt": [
         "släkt"

@@ -594,6 +594,11 @@
         "affischpelare",
         "affischpelarna"
     ],
+    "affix": [
+        "affixet",
+        "affix",
+        "affixen"
+    ],
     "affär": [
         "affär",
         "affären",
@@ -1881,6 +1886,11 @@
         "anföringsteckenet",
         "anföringstecknen"
     ],
+    "anföringsverb": [
+        "anföringsverbet",
+        "anföringsverb",
+        "anföringsverben"
+    ],
     "anförvant": [
         "anförvant",
         "anförvanten",
@@ -3129,6 +3139,11 @@
         "arbetsbok",
         "arbetsboken",
         "arbetsböcker"
+    ],
+    "arbetsbord": [
+        "arbetsbordet",
+        "arbetsbord",
+        "arbetsborden"
     ],
     "arbetsbrist": [
         "arbetsbrist",
@@ -6342,7 +6357,7 @@
     "bechamelsås": [
         "bechamelsås",
         "bechamelsåsen",
-        "<\/i>eller",
+        "</i>eller",
         "<i>béchamelsås",
         "béchamelsåsen"
     ],
@@ -6366,6 +6381,10 @@
         "bedrift",
         "bedriften",
         "bedrifter"
+    ],
+    "bedrägeri": [
+        "bedrägeriet",
+        "bedrägerier"
     ],
     "bedrövelse": [
         "bedrövelse",
@@ -7331,6 +7350,11 @@
     "beredskapstjänst": [
         "beredskapstjänst",
         "beredskapstjänsten"
+    ],
+    "berg": [
+        "berget",
+        "berg",
+        "bergen"
     ],
     "berg-och-dalbana": [
         "berg-och-dalbana",
@@ -16853,6 +16877,14 @@
         "efterkänningen",
         "efterkänningar"
     ],
+    "efterled": [
+        "efterledet",
+        "efterleden",
+        "efterled",
+        "efterleder",
+        "efterleden",
+        "efterlederna"
+    ],
     "efterlevandepension": [
         "efterlevandepension",
         "efterlevandepensionen",
@@ -19238,6 +19270,10 @@
     "fattigdom": [
         "fattigdom",
         "fattigdomen"
+    ],
+    "fattiglapp": [
+        "fattiglappen",
+        "fattiglappar"
     ],
     "fattigvård": [
         "fattigvård",
@@ -22193,6 +22229,11 @@
         "fruktträdgården",
         "fruktträdgårdar"
     ],
+    "fruntimmer": [
+        "fruntimret",
+        "fruntimmer",
+        "fruntimren"
+    ],
     "fruntimmerskarl": [
         "fruntimmerskarl",
         "fruntimmerskarlen",
@@ -22265,6 +22306,10 @@
         "frände",
         "fränden",
         "fränder"
+    ],
+    "frändskap": [
+        "frändskapen",
+        "frändskaper"
     ],
     "fräs": [
         "fräs",
@@ -23026,6 +23071,11 @@
         "fårtickan",
         "fårtickor"
     ],
+    "fåtal": [
+        "fåtalet",
+        "fåtal",
+        "fåtalen"
+    ],
     "fåtölj": [
         "fåtölj",
         "fåtöljen",
@@ -23768,6 +23818,11 @@
         "förlamning",
         "förlamningen",
         "förlamningar"
+    ],
+    "förled": [
+        "förledet",
+        "förleden",
+        "förlederna"
     ],
     "förlikning": [
         "förlikning",
@@ -25449,6 +25504,11 @@
         "garnvindan",
         "garnvindor"
     ],
+    "garv": [
+        "garvet",
+        "garv",
+        "garven"
+    ],
     "garvare": [
         "garvare",
         "garvaren",
@@ -26616,6 +26676,11 @@
         "glömska",
         "glömskan"
     ],
+    "gnabb": [
+        "gnabbet",
+        "gnabb",
+        "gnabben"
+    ],
     "gnagare": [
         "gnagare",
         "gnagaren",
@@ -26899,6 +26964,10 @@
         "gourmé",
         "gourmén",
         "gourméer"
+    ],
+    "graal": [
+        "graalen",
+        "gralen"
     ],
     "grabb": [
         "grabb",
@@ -29453,7 +29522,7 @@
         "hashtagen",
         "hashtags",
         "hashtagar",
-        "<\/i>eller",
+        "</i>eller",
         "<i>hashtagg",
         "hashtaggen",
         "hashtags",
@@ -33462,6 +33531,9 @@
         "infamin",
         "infamier"
     ],
+    "infanteri": [
+        "infanteriet"
+    ],
     "infanterist": [
         "infanterist",
         "infanteristen",
@@ -37395,6 +37467,10 @@
         "kavallen",
         "kavaller"
     ],
+    "kavalleri": [
+        "kavalleriet",
+        "kavallerier"
+    ],
     "kavallerist": [
         "kavallerist",
         "kavalleristen",
@@ -38078,6 +38154,10 @@
         "clitoris",
         "clitorisen",
         "clitorisar"
+    ],
+    "kliv": [
+        "klivet",
+        "kliven"
     ],
     "klo": [
         "klo",
@@ -41272,6 +41352,10 @@
         "krokväg",
         "krokvägen",
         "krokvägar"
+    ],
+    "krom": [
+        "kromet",
+        "kromen"
     ],
     "kromosom": [
         "kromosom",
@@ -45555,6 +45639,10 @@
         "lurendrejare",
         "lurendrejarna"
     ],
+    "lurendrejeri": [
+        "lurendrejeriet",
+        "lurendrejerier"
+    ],
     "lurk": [
         "lurk",
         "lurken",
@@ -45604,6 +45692,11 @@
         "lustmördaren",
         "lustmördare",
         "lustmördarna"
+    ],
+    "lustspel": [
+        "lustspelet",
+        "lustspel",
+        "lustspelen"
     ],
     "lut": [
         "lut",
@@ -47110,6 +47203,11 @@
         "maktordning",
         "maktordningen",
         "maktordningar"
+    ],
+    "maktspel": [
+        "maktspelet",
+        "maktspel",
+        "maktspelen"
     ],
     "mal": [
         "mal",
@@ -48937,6 +49035,9 @@
         "mineraren",
         "minerare",
         "minerarna"
+    ],
+    "mingel": [
+        "minglet"
     ],
     "miniatyrisering": [
         "miniatyrisering",
@@ -51479,6 +51580,12 @@
     "nativitet": [
         "nativitet",
         "nativiteten"
+    ],
+    "natrium": [
+        "natriet",
+        "natrium",
+        "natriumet",
+        "Na"
     ],
     "natriumklorid": [
         "natriumklorid",
@@ -54963,6 +55070,10 @@
         "plantor",
         "planta"
     ],
+    "plast": [
+        "plasten",
+        "plaster"
+    ],
     "plats": [
         "platsen",
         "platser"
@@ -55076,6 +55187,11 @@
         "predikamentet",
         "predikament",
         "predikamenten"
+    ],
+    "prefix": [
+        "prefixet",
+        "prefix",
+        "prefixen"
     ],
     "premie": [
         "premien",
@@ -56477,6 +56593,10 @@
         "rabattkupong",
         "rabattkupongen",
         "rabattkuponger"
+    ],
+    "rabbi": [
+        "rabbin",
+        "rabbier"
     ],
     "rabulism": [
         "rabulism",
@@ -60218,6 +60338,10 @@
         "salstenta",
         "salstentan",
         "salstentor"
+    ],
+    "salt": [
+        "saltet",
+        "salter"
     ],
     "saltbildare": [
         "saltbildare",
@@ -64105,6 +64229,11 @@
         "skrapan",
         "skrapor"
     ],
+    "skratt": [
+        "skrattet",
+        "skratt",
+        "skratten"
+    ],
     "skrattare": [
         "skrattare",
         "skrattaren",
@@ -64185,6 +64314,11 @@
         "skrivbok",
         "skrivboken",
         "skrivböcker"
+    ],
+    "skrivbord": [
+        "skrivbordet",
+        "skrivbord",
+        "skrivborden"
     ],
     "skrivbordslåda": [
         "skrivbordslåda",
@@ -64500,6 +64634,11 @@
         "skuta",
         "skutan",
         "skutor"
+    ],
+    "skutt": [
+        "skuttet",
+        "skutt",
+        "skutten"
     ],
     "skvadron": [
         "skvadron",
@@ -65332,6 +65471,14 @@
         "slutklämmen",
         "slutklämmar"
     ],
+    "slutled": [
+        "slutledet",
+        "slutleden",
+        "slutled",
+        "slutleder",
+        "slutleden",
+        "slutlederna"
+    ],
     "slutledning": [
         "slutledning",
         "slutledningen",
@@ -65441,6 +65588,14 @@
         "släktsaga",
         "släktsagan",
         "släktsagor"
+    ],
+    "släktskap": [
+        "släktskapet",
+        "släktskapen",
+        "släktskap",
+        "släktskaper",
+        "släktskapen",
+        "släktskaperna"
     ],
     "slända": [
         "slända",
@@ -67756,7 +67911,7 @@
         "springschas",
         "springschasen",
         "springschasar",
-        "<\/i>eller",
+        "</i>eller",
         "<i>springsjas",
         "springsjasen",
         "springsjasar"
@@ -68550,6 +68705,10 @@
         "stavning",
         "stavningen",
         "stavningar"
+    ],
+    "steg": [
+        "steget",
+        "stegen"
     ],
     "stege": [
         "stege",
@@ -69833,6 +69992,10 @@
         "stump",
         "stumpen",
         "stumpar"
+    ],
+    "stumpa": [
+        "stumpan",
+        "stumpor"
     ],
     "stund": [
         "stund",
@@ -73578,6 +73741,11 @@
         "tillsägelsen",
         "tillsägelser"
     ],
+    "tilltal": [
+        "tilltalet",
+        "tilltal",
+        "tilltalen"
+    ],
     "tilltro": [
         "tilltro",
         "tilltron"
@@ -77101,6 +77269,9 @@
         "underhållningen",
         "underhållningar"
     ],
+    "underjord": [
+        "underjorden"
+    ],
     "underkant": [
         "underkant",
         "underkanten",
@@ -79367,6 +79538,11 @@
         "utspringet",
         "utspring",
         "utspringen"
+    ],
+    "utsprång": [
+        "utsprånget",
+        "utsprång",
+        "utsprången"
     ],
     "utsträckning": [
         "utsträckning",
@@ -84247,7 +84423,7 @@
     "äppelsyra": [
         "äppelsyra",
         "äppelsyran",
-        "<\/i>även",
+        "</i>även",
         "<i>äpplesyra",
         "äpplesyran"
     ],
@@ -86693,5 +86869,8 @@
         "övärld",
         "övärlden",
         "övärldar"
+    ],
+    "rabbin": [
+        "rabbinen"
     ]
 }

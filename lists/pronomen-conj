@@ -78,5 +78,22 @@
         "vårt",
         "våra",
         "vår"
+    ],
+    "hon": [
+        "henne",
+        "hennes"
+    ],
+    "han": [
+        "honom",
+        "hans"
+    ],
+    "den": [
+        "deras",
+        "det",
+        "dens",
+        "dess",
+        "de",
+        "dem",
+        "dom"
     ]
 }
