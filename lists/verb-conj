@@ -1381,7 +1381,6 @@
         "avisat"
     ],
     "avisera": [
-        "avisera",
         "aviserade",
         "aviserat"
     ],
@@ -3578,9 +3577,9 @@
         "betalade",
         "betalat"
     ],
-    "betalt kvitteras/kvitterat": [
+    "betalt kvitteras\/kvitterat": [
         "betalt",
-        "kvitteras/kvitterat",
+        "kvitteras\/kvitterat",
         "~de",
         "~t"
     ],
@@ -8948,6 +8947,11 @@
         "frikänt",
         "frikänner"
     ],
+    "frilägga": [
+        "frilade",
+        "frilagt",
+        "frilägger"
+    ],
     "frisera": [
         "frisera",
         "friserade",
@@ -12835,9 +12839,9 @@
         "gnuggat"
     ],
     "gny": [
-        "gny",
         "gnydde",
-        "gnytt"
+        "gnytt",
+        "gnyr"
     ],
     "gnägga": [
         "gnägga",
@@ -13201,8 +13205,7 @@
     "gräva": [
         "grävde",
         "grävt",
-        "gräver",
-        "gräva"
+        "gräver"
     ],
     "gräva ner sig": [
         "grävde",
@@ -13799,8 +13802,6 @@
         "harangerat"
     ],
     "harkla sig": [
-        "harkla",
-        "sig",
         "harklade",
         "harklat"
     ],
@@ -14007,8 +14008,6 @@
         "hittat"
     ],
     "hitta på": [
-        "hitta",
-        "på",
         "hittade",
         "hittat"
     ],
@@ -17287,6 +17286,10 @@
         "klått",
         "klår"
     ],
+    "klåpa": [
+        "klåpade",
+        "klåpat"
+    ],
     "klösa": [
         "klösa",
         "klöste",
@@ -17309,7 +17312,7 @@
         "ner",
         "knackade",
         "knackat",
-        "</i>eller",
+        "<\/i>eller",
         "<i>knacka",
         "ned",
         "knackade",
@@ -17361,6 +17364,10 @@
         "knarra",
         "knarrade",
         "knarrat"
+    ],
+    "knasa till": [
+        "knasade",
+        "knasat"
     ],
     "knastra": [
         "knastra",
@@ -19961,6 +19968,10 @@
         "luckrade",
         "luckrat"
     ],
+    "lufsa": [
+        "lufsade",
+        "lufsat"
+    ],
     "lufta": [
         "lufta",
         "luftade",
@@ -22494,6 +22505,10 @@
         "närvarit",
         "närvarar"
     ],
+    "nästla sig in": [
+        "nästlade",
+        "nästlat"
+    ],
     "nätverka": [
         "nätverka",
         "nätverkade",
@@ -22541,8 +22556,6 @@
         "gör"
     ],
     "nöja sig": [
-        "nöja",
-        "sig",
         "nöjde",
         "nöjt",
         "nöjer"
@@ -23388,6 +23401,10 @@
         "pendlade",
         "pendlat"
     ],
+    "penetrera": [
+        "penetrerade",
+        "penetrerat"
+    ],
     "pensionera": [
         "pensionera",
         "pensionerade",
@@ -23622,8 +23639,7 @@
     ],
     "planta": [
         "plantade",
-        "plantat",
-        "planta"
+        "plantat"
     ],
     "plantera": [
         "plantera",
@@ -23738,7 +23754,8 @@
         "plägat"
     ],
     "plåga": [
-        "plåga"
+        "plågade",
+        "plågat"
     ],
     "plåna ut": [
         "plåna ut",
@@ -24005,7 +24022,7 @@
         "ner",
         "prioriterade",
         "prioriterat",
-        "</i>eller",
+        "<\/i>eller",
         "<i>prioritera",
         "ned",
         "prioriterade",
@@ -27664,7 +27681,6 @@
         "skräller"
     ],
     "skrämma": [
-        "skrämma",
         "skrämde",
         "skrämt",
         "skrämmer"
@@ -31226,6 +31242,10 @@
         "svamlade",
         "svamlat"
     ],
+    "svanka": [
+        "svankade",
+        "svankat"
+    ],
     "svansa": [
         "svansa",
         "svansade",
@@ -33836,6 +33856,10 @@
         "i",
         "tutade",
         "tutat"
+    ],
+    "tutta": [
+        "tuttade",
+        "tuttat"
     ],
     "tveka": [
         "tveka",
@@ -36478,6 +36502,11 @@
         "vetenskapade",
         "vetenskapat"
     ],
+    "vetta": [
+        "vette",
+        "vettat",
+        "vetter"
+    ],
     "veva": [
         "veva",
         "vevade",
@@ -37340,6 +37369,9 @@
         "värnade",
         "värnat"
     ],
+    "värskas": [
+        "vätskats"
+    ],
     "värva": [
         "värva",
         "värvade",
@@ -37377,6 +37409,10 @@
         "sig",
         "vätskade",
         "vätskat"
+    ],
+    "vätskas": [
+        "vätskat",
+        "vätskades"
     ],
     "väva": [
         "väva",
@@ -37706,7 +37742,8 @@
         "ägnat"
     ],
     "äkta": [
-        "äkta"
+        "äktade",
+        "äktat"
     ],
     "älga": [
         "älga",
@@ -39155,12 +39192,5 @@
         "övningskörde",
         "övningskört",
         "övningskör"
-    ],
-    "vätskas": [
-        "vätskat",
-        "vätskades"
-    ],
-    "värskas": [
-        "vätskats"
     ]
 }

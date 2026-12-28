@@ -5,6 +5,20 @@
         "andre",
         "andra"
     ],
+    "den": [
+        "deras",
+        "det",
+        "dens",
+        "dess",
+        "de",
+        "dem",
+        "dom"
+    ],
+    "denna": [
+        "denne",
+        "detta",
+        "dessa"
+    ],
     "du": [
         "dig",
         "dej"
@@ -25,6 +39,14 @@
     "er": [
         "ert",
         "era"
+    ],
+    "han": [
+        "honom",
+        "hans"
+    ],
+    "hon": [
+        "henne",
+        "hennes"
     ],
     "ingen": [
         "ingen",
@@ -66,6 +88,9 @@
     "vad": [
         "vad"
     ],
+    "varannan": [
+        "vartannat"
+    ],
     "vi": [
         "oss"
     ],
@@ -78,22 +103,5 @@
         "vårt",
         "våra",
         "vår"
-    ],
-    "hon": [
-        "henne",
-        "hennes"
-    ],
-    "han": [
-        "honom",
-        "hans"
-    ],
-    "den": [
-        "deras",
-        "det",
-        "dens",
-        "dess",
-        "de",
-        "dem",
-        "dom"
     ]
 }

@@ -314,7 +314,6 @@
         "altererade"
     ],
     "alternativ": [
-        "alternativ",
         "alternativt",
         "alternativa"
     ],
@@ -3395,6 +3394,10 @@
         "demoniskt",
         "demoniska"
     ],
+    "demonstrativ": [
+        "demonstrativt",
+        "demonstrativa"
+    ],
     "dental": [
         "dental",
         "dentalt",
@@ -4967,6 +4970,10 @@
         "fascistiskt",
         "fascistiska"
     ],
+    "faslig": [
+        "fasligt",
+        "fasliga"
+    ],
     "fast": [
         "fast",
         "fast",
@@ -6053,6 +6060,10 @@
     ],
     "funkis": [
         "funkis"
+    ],
+    "funkofobisk": [
+        "funkofobiskt",
+        "funkofobiska"
     ],
     "funktionell": [
         "funktionell",
@@ -8367,6 +8378,10 @@
         "hermeneutiskt",
         "hermeneutiska"
     ],
+    "hermetisk": [
+        "hermetiskt",
+        "hermetiska"
+    ],
     "heroisk": [
         "heroisk",
         "heroiskt",
@@ -8701,6 +8716,10 @@
         "hurtig",
         "hurtigt",
         "hurtiga"
+    ],
+    "hutlös": [
+        "hutlöst",
+        "hutlösa"
     ],
     "huvudlös": [
         "huvudlös",
@@ -17266,6 +17285,10 @@
         "ostligt",
         "ostliga"
     ],
+    "ostraffad": [
+        "ostraffat",
+        "ostraffade"
+    ],
     "ostyrig": [
         "ostyrig",
         "ostyrigt",
@@ -22440,6 +22463,10 @@
     "strömförande": [
         "strömförande"
     ],
+    "stubbig": [
+        "stubbigt",
+        "stubbiga"
+    ],
     "stucken": [
         "stucken",
         "stucket",
@@ -23224,6 +23251,10 @@
         "taskigt",
         "taskiga",
         "taskig"
+    ],
+    "tecknad": [
+        "tecknat",
+        "tecknade"
     ],
     "tegelröd": [
         "tegelröd",
