@@ -4932,6 +4932,10 @@
         "fantasifullt",
         "fantasifulla"
     ],
+    "fantasilös": [
+        "fantasilöst",
+        "fantasilösa"
+    ],
     "fantastisk": [
         "fantastisk",
         "fantastiskt",
@@ -8324,6 +8328,10 @@
         "hemgjord",
         "hemgjort",
         "hemgjorda"
+    ],
+    "hemlagad": [
+        "hemlagat",
+        "hemlagade"
     ],
     "hemlig": [
         "hemlig",
@@ -15243,6 +15251,10 @@
         "nyvunnet",
         "nyvunna"
     ],
+    "nyöppnad": [
+        "nyöppnat",
+        "nyöppnade"
+    ],
     "nämnvärd": [
         "nämnvärd",
         "nämnvärt",
@@ -16569,6 +16581,10 @@
         "omfångsrikt",
         "omfångsrika"
     ],
+    "omgift": [
+        "omgift",
+        "omgifta"
+    ],
     "omgående": [
         "omgående"
     ],
@@ -17560,6 +17576,10 @@
         "outrotlig",
         "outrotligt",
         "outrotliga"
+    ],
+    "outsagd": [
+        "outsagt",
+        "outsagda"
     ],
     "outsinlig": [
         "outsinlig",
@@ -20725,6 +20745,10 @@
         "sjövärdigt",
         "sjövärdiga"
     ],
+    "skabbig": [
+        "skabbigt",
+        "skabbiga"
+    ],
     "skadeglad": [
         "skadeglad",
         "skadeglatt",
@@ -20931,6 +20955,10 @@
         "skottsäker",
         "skottsäkert",
         "skottsäkra"
+    ],
+    "skrabbig": [
+        "skrabbigt",
+        "skrabbiga"
     ],
     "skral": [
         "skral",
@@ -25591,6 +25619,10 @@
         "valhänt",
         "valhänt",
         "valhänta"
+    ],
+    "vallonsk": [
+        "vallonskt",
+        "vallonska"
     ],
     "van": [
         "van",

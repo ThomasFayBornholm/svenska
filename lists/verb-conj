@@ -7839,6 +7839,10 @@
         "fallit",
         "faller"
     ],
+    "fallera": [
+        "fallerade",
+        "fallerat"
+    ],
     "falna": [
         "falna",
         "falnade",
@@ -18955,6 +18959,10 @@
         "käkade",
         "käkat"
     ],
+    "källsortera": [
+        "källsorterade",
+        "källsorterat"
+    ],
     "kämpa": [
         "kämpa",
         "kämpade",
@@ -25384,6 +25392,14 @@
         "ringbarkade",
         "ringbarkat"
     ],
+    "ringla": [
+        "ringlade",
+        "ringlat"
+    ],
+    "ringla sig": [
+        "ringlade",
+        "ringlat"
+    ],
     "rinna": [
         "rinna",
         "rann",
@@ -27386,9 +27402,6 @@
         "skojat"
     ],
     "skoja till sig": [
-        "skoja",
-        "till",
-        "sig",
         "skojade",
         "skojat"
     ],
@@ -31265,6 +31278,10 @@
         "svartmåla",
         "svartmålade",
         "svartmålat"
+    ],
+    "svarva": [
+        "svarvade",
+        "svarvat"
     ],
     "svassa": [
         "svassa",
